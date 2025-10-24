@@ -1,0 +1,14 @@
+flask
+sentence-transformers>=2.2.2
+faiss-cpu
+pandas
+numpy
+pyyaml
+pillow
+pytesseract
+PyPDF2
+python-docx
+spacy
+torch
+tqdm
+scikit-learn

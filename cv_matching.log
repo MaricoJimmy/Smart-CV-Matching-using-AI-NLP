@@ -1,0 +1,1702 @@
+2025-10-23 15:11:31,520 - INFO - Use pytorch device_name: cpu
+2025-10-23 15:11:31,520 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 15:11:32,331 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.2:5000
+2025-10-23 15:11:32,331 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 15:11:32,344 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 15:11:41,949 - INFO - Use pytorch device_name: cpu
+2025-10-23 15:11:41,950 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 15:11:43,089 - WARNING -  * Debugger is active!
+2025-10-23 15:11:43,094 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 15:14:27,243 - INFO - Use pytorch device_name: cpu
+2025-10-23 15:14:27,243 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 15:14:27,998 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.2:5000
+2025-10-23 15:14:27,998 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 15:14:28,010 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 15:14:37,232 - INFO - Use pytorch device_name: cpu
+2025-10-23 15:14:37,233 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 15:14:37,869 - WARNING -  * Debugger is active!
+2025-10-23 15:14:37,882 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 15:18:22,551 - INFO - 127.0.0.1 - - [23/Oct/2025 15:18:22] "GET / HTTP/1.1" 200 -
+2025-10-23 15:18:29,760 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 15:18:29,765 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'Account Manager', 'UX Researcher']
+2025-10-23 15:18:29,773 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\provider.py', reloading
+2025-10-23 15:18:29,774 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\__init__.py', reloading
+2025-10-23 15:18:29,777 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\encoder.py', reloading
+2025-10-23 15:18:29,852 - INFO - 127.0.0.1 - - [23/Oct/2025 15:18:29] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 15:18:32,088 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 15:18:47,591 - INFO - Use pytorch device_name: cpu
+2025-10-23 15:18:47,592 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 15:18:48,692 - WARNING -  * Debugger is active!
+2025-10-23 15:18:48,708 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 16:14:31,417 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:14:31,417 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:14:32,028 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 16:14:32,028 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 16:14:32,046 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:14:39,423 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:14:39,423 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:14:39,867 - WARNING -  * Debugger is active!
+2025-10-23 16:14:39,871 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 16:15:54,293 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\os.py', reloading
+2025-10-23 16:15:54,298 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\posixpath.py', reloading
+2025-10-23 16:15:54,301 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\ntpath.py', reloading
+2025-10-23 16:15:54,312 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\genericpath.py', reloading
+2025-10-23 16:15:54,850 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-10-23 16:15:54,855 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2025-10-23 16:15:54,866 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-10-23 16:15:54,874 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-10-23 16:15:54,884 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-10-23 16:15:54,898 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-10-23 16:15:54,903 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-10-23 16:15:54,916 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-10-23 16:15:54,924 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\SentenceTransformer.py', reloading
+2025-10-23 16:15:54,929 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-10-23 16:15:54,939 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\__init__.py', reloading
+2025-10-23 16:15:54,941 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\metrics\\__init__.py', reloading
+2025-10-23 16:15:54,949 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\metrics\\pairwise.py', reloading
+2025-10-23 16:15:54,953 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\utils\\__init__.py', reloading
+2025-10-23 16:15:54,961 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\utils\\_param_validation.py', reloading
+2025-10-23 16:15:54,995 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-10-23 16:15:54,999 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\Image.py', reloading
+2025-10-23 16:15:55,015 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\__init__.py', reloading
+2025-10-23 16:15:55,017 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\_reader.py', reloading
+2025-10-23 16:15:56,660 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:16:19,065 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:16:19,065 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:16:20,005 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 16:16:20,005 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 16:16:20,012 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:16:27,545 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:16:27,545 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:16:27,972 - WARNING -  * Debugger is active!
+2025-10-23 16:16:27,976 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 16:19:08,523 - INFO - 127.0.0.1 - - [23/Oct/2025 16:19:08] "GET / HTTP/1.1" 200 -
+2025-10-23 16:19:09,511 - INFO - 127.0.0.1 - - [23/Oct/2025 16:19:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-23 16:19:14,997 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:19:15,002 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'Account Manager', 'UX Researcher']
+2025-10-23 16:19:15,003 - INFO - 127.0.0.1 - - [23/Oct/2025 16:19:15] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:21:16,731 - INFO - 127.0.0.1 - - [23/Oct/2025 16:21:16] "GET /job_detail/32 HTTP/1.1" 200 -
+2025-10-23 16:21:22,148 - INFO - 127.0.0.1 - - [23/Oct/2025 16:21:22] "GET /job_detail/96 HTTP/1.1" 200 -
+2025-10-23 16:21:26,809 - INFO - 127.0.0.1 - - [23/Oct/2025 16:21:26] "GET /job_detail/32 HTTP/1.1" 200 -
+2025-10-23 16:27:48,409 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 16:27:48,410 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 16:27:50,401 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:28:07,272 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:28:07,272 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:28:07,777 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 16:28:07,777 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 16:28:07,786 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:28:15,084 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:28:15,084 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:28:15,523 - WARNING -  * Debugger is active!
+2025-10-23 16:28:15,528 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 16:28:22,216 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:22] "GET / HTTP/1.1" 200 -
+2025-10-23 16:28:27,808 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:28:27,812 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:28:27,813 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:27] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:28:40,202 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:40] "GET / HTTP/1.1" 200 -
+2025-10-23 16:28:46,033 - INFO - Uploaded CV: CVthuctap.pdf, NER: {'name': 'phát tri\u1ec3n', 'email': 'tudo9256@gmail.com', 'phone': '032004036220', 'skills': ['python', 'java', 'html', 'css', 'machine learning', 'deep learning'], 'all_names': ['phát tri\u1ec3n', 'nghi\u1ec7p trong', 's\u01b0 v\u1ec1 AI', 'nghiên c\u1ee9u', 'các mô hình h\u1ecdc', 'Machine Learning', 'vào các gi\u1ea3i', '\u0102NG Thành', 'C++ Python', 'Java HTML CSS K OTLIN', 'Làm', 'gi\u1ea3i', 'bình khá HO\u1ea0T', 'Ph\u1ee5c', 'bình lu\u1eadn', 'ngôn ng\u1eef', 'Vai trò Lên', 'các k\u1ebf ho\u1ea1ch', 'K\u1ebft Qu\u1ea3', 'hu\u1ea5n luy\u1ec7n', 'máy h\u1ecdc', 'chính xác không cao'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['032004036220']}
+2025-10-23 16:28:46,034 - INFO - Top matches for CVthuctap.pdf: ['Java Developer', 'Architectural Designer', 'Front-End Developer', 'Marketing Manager', 'Systems Engineer']
+2025-10-23 16:28:46,035 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:46] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:28:53,981 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:53] "GET /job_detail/96 HTTP/1.1" 200 -
+2025-10-23 16:28:57,410 - INFO - 127.0.0.1 - - [23/Oct/2025 16:28:57] "GET /job_detail/96 HTTP/1.1" 200 -
+2025-10-23 16:29:00,965 - INFO - 127.0.0.1 - - [23/Oct/2025 16:29:00] "GET /job_detail/96 HTTP/1.1" 200 -
+2025-10-23 16:32:09,079 - INFO - 127.0.0.1 - - [23/Oct/2025 16:32:09] "GET / HTTP/1.1" 200 -
+2025-10-23 16:32:16,291 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:32:16,295 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:32:16,296 - INFO - 127.0.0.1 - - [23/Oct/2025 16:32:16] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:32:24,335 - INFO - 127.0.0.1 - - [23/Oct/2025 16:32:24] "GET /job_detail/8 HTTP/1.1" 200 -
+2025-10-23 16:33:06,032 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\typing.py', reloading
+2025-10-23 16:33:07,266 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 16:33:14,915 - INFO - Use pytorch device_name: cpu
+2025-10-23 16:33:14,915 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 16:33:15,816 - WARNING -  * Debugger is active!
+2025-10-23 16:33:15,819 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 16:33:33,945 - INFO - 127.0.0.1 - - [23/Oct/2025 16:33:33] "GET / HTTP/1.1" 200 -
+2025-10-23 16:33:34,947 - INFO - 127.0.0.1 - - [23/Oct/2025 16:33:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-23 16:33:40,748 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:33:40,750 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:33:40,750 - INFO - 127.0.0.1 - - [23/Oct/2025 16:33:40] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:37:23,524 - INFO - 127.0.0.1 - - [23/Oct/2025 16:37:23] "GET / HTTP/1.1" 200 -
+2025-10-23 16:37:29,076 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:37:29,079 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:37:29,079 - INFO - 127.0.0.1 - - [23/Oct/2025 16:37:29] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:39:58,129 - INFO - 127.0.0.1 - - [23/Oct/2025 16:39:58] "GET / HTTP/1.1" 200 -
+2025-10-23 16:40:03,101 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:40:03,103 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:40:03,104 - INFO - 127.0.0.1 - - [23/Oct/2025 16:40:03] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:48:06,137 - INFO - 127.0.0.1 - - [23/Oct/2025 16:48:06] "GET / HTTP/1.1" 200 -
+2025-10-23 16:48:11,464 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:48:11,468 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:48:11,469 - INFO - 127.0.0.1 - - [23/Oct/2025 16:48:11] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:52:55,136 - INFO - 127.0.0.1 - - [23/Oct/2025 16:52:55] "GET / HTTP/1.1" 200 -
+2025-10-23 16:53:00,345 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:53:00,348 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:53:00,349 - INFO - 127.0.0.1 - - [23/Oct/2025 16:53:00] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:59:32,482 - INFO - 127.0.0.1 - - [23/Oct/2025 16:59:32] "GET / HTTP/1.1" 200 -
+2025-10-23 16:59:37,722 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 16:59:37,724 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 16:59:37,725 - INFO - 127.0.0.1 - - [23/Oct/2025 16:59:37] "POST /upload HTTP/1.1" 200 -
+2025-10-23 16:59:58,911 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\__init__.py', reloading
+2025-10-23 16:59:58,936 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 16:59:58,982 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\functools.py', reloading
+2025-10-23 16:59:58,988 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\__init__.py', reloading
+2025-10-23 16:59:58,997 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_data.py', reloading
+2025-10-23 17:00:00,952 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:00:09,175 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:00:09,175 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:00:09,672 - WARNING -  * Debugger is active!
+2025-10-23 17:00:09,675 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:02:30,735 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\nn\\__init__.py', reloading
+2025-10-23 17:02:30,984 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\nn\\modules\\__init__.py', reloading
+2025-10-23 17:02:30,997 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\nn\\modules\\container.py', reloading
+2025-10-23 17:02:31,032 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py', reloading
+2025-10-23 17:02:31,084 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\fit_mixin.py', reloading
+2025-10-23 17:02:31,100 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\peft_mixin.py', reloading
+2025-10-23 17:02:31,112 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\collections\\__init__.py', reloading
+2025-10-23 17:02:31,164 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\collections\\abc.py', reloading
+2025-10-23 17:02:31,192 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\similarity_functions.py', reloading
+2025-10-23 17:02:31,213 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\model_card.py', reloading
+2025-10-23 17:02:31,236 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\dataclasses.py', reloading
+2025-10-23 17:02:32,047 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:02:41,114 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:02:41,114 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:02:41,743 - WARNING -  * Debugger is active!
+2025-10-23 17:02:41,748 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:02:42,095 - INFO - 127.0.0.1 - - [23/Oct/2025 17:02:42] "GET / HTTP/1.1" 200 -
+2025-10-23 17:02:48,329 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:02:48,333 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:02:48,334 - INFO - 127.0.0.1 - - [23/Oct/2025 17:02:48] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:06:58,367 - INFO - 127.0.0.1 - - [23/Oct/2025 17:06:58] "GET / HTTP/1.1" 200 -
+2025-10-23 17:07:03,998 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:07:04,002 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:07:04,004 - INFO - 127.0.0.1 - - [23/Oct/2025 17:07:04] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:09:34,112 - INFO - 127.0.0.1 - - [23/Oct/2025 17:09:34] "GET / HTTP/1.1" 200 -
+2025-10-23 17:09:39,296 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:09:39,299 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:09:39,301 - INFO - 127.0.0.1 - - [23/Oct/2025 17:09:39] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:09:55,429 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\functools.py', reloading
+2025-10-23 17:09:56,989 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:10:05,570 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:10:05,570 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:10:06,128 - WARNING -  * Debugger is active!
+2025-10-23 17:10:06,136 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:12:47,087 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-10-23 17:12:48,267 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:12:56,515 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:12:56,515 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:12:56,980 - WARNING -  * Debugger is active!
+2025-10-23 17:12:56,984 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:12:57,850 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:12:57,854 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:12:59,138 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:13:08,270 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:13:08,271 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:13:08,883 - WARNING -  * Debugger is active!
+2025-10-23 17:13:08,892 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:16:18,547 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-10-23 17:16:18,551 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2025-10-23 17:16:18,555 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-10-23 17:16:18,562 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-10-23 17:16:18,567 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-10-23 17:16:18,577 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-10-23 17:16:18,580 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-10-23 17:16:18,588 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-10-23 17:16:18,599 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\SentenceTransformer.py', reloading
+2025-10-23 17:16:18,603 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-10-23 17:16:18,621 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\__init__.py', reloading
+2025-10-23 17:16:18,626 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\_reader.py', reloading
+2025-10-23 17:16:19,136 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:16:19,137 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:16:19,138 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:16:20,631 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:16:29,460 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:16:29,460 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:16:30,029 - WARNING -  * Debugger is active!
+2025-10-23 17:16:30,038 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:16:30,467 - INFO - 127.0.0.1 - - [23/Oct/2025 17:16:30] "GET / HTTP/1.1" 200 -
+2025-10-23 17:16:36,746 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:16:36,748 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:16:36,748 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:16:36,749 - INFO - 127.0.0.1 - - [23/Oct/2025 17:16:36] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:16:38,981 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:16:38,983 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:16:38,983 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:16:38,984 - INFO - 127.0.0.1 - - [23/Oct/2025 17:16:38] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:17:01,883 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:17:01,883 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:17:02,831 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:17:02,831 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:17:02,839 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:17:10,069 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:17:10,069 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:17:10,495 - WARNING -  * Debugger is active!
+2025-10-23 17:17:10,498 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:17:15,714 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:17:15,715 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:17:15,715 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:17:15,715 - INFO - 127.0.0.1 - - [23/Oct/2025 17:17:15] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:17:24,238 - INFO - 127.0.0.1 - - [23/Oct/2025 17:17:24] "GET / HTTP/1.1" 200 -
+2025-10-23 17:17:33,188 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:17:33,188 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:17:33,188 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:17:33,189 - INFO - 127.0.0.1 - - [23/Oct/2025 17:17:33] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:22:23,135 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:22:23,136 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:22:24,340 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:22:32,420 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:22:32,421 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:22:32,934 - WARNING -  * Debugger is active!
+2025-10-23 17:22:32,941 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:22:33,181 - INFO - 127.0.0.1 - - [23/Oct/2025 17:22:33] "GET / HTTP/1.1" 200 -
+2025-10-23 17:22:41,075 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:22:41,076 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:22:41,076 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:22:41,077 - INFO - 127.0.0.1 - - [23/Oct/2025 17:22:41] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:24:33,189 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\__init__.py', reloading
+2025-10-23 17:24:33,203 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\utils\\__init__.py', reloading
+2025-10-23 17:24:33,213 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\utils\\_param_validation.py', reloading
+2025-10-23 17:24:33,239 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\metrics\\__init__.py', reloading
+2025-10-23 17:24:33,251 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sklearn\\metrics\\pairwise.py', reloading
+2025-10-23 17:24:33,737 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:24:33,738 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:24:33,739 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:24:35,025 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:24:43,430 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:24:43,430 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:24:43,920 - WARNING -  * Debugger is active!
+2025-10-23 17:24:43,923 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:24:44,119 - INFO - 127.0.0.1 - - [23/Oct/2025 17:24:44] "GET / HTTP/1.1" 200 -
+2025-10-23 17:24:50,063 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:24:50,064 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:24:50,065 - ERROR - Upload error
+Traceback (most recent call last):
+  File "E:\project\app_with_ranking.py", line 226, in upload_cv
+    return jsonify({
+  File "E:\project\venv\lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type float32 is not JSON serializable
+2025-10-23 17:24:50,067 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\provider.py', reloading
+2025-10-23 17:24:50,070 - INFO - 127.0.0.1 - - [23/Oct/2025 17:24:50] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:24:50,071 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\__init__.py', reloading
+2025-10-23 17:24:50,071 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\encoder.py', reloading
+2025-10-23 17:24:50,842 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:24:58,862 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:24:58,862 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:24:59,809 - WARNING -  * Debugger is active!
+2025-10-23 17:24:59,814 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:25:00,712 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:25:00,713 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:25:00,713 - ERROR - Upload error
+Traceback (most recent call last):
+  File "E:\project\app_with_ranking.py", line 226, in upload_cv
+    return jsonify({
+  File "E:\project\venv\lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type float32 is not JSON serializable
+2025-10-23 17:25:00,714 - INFO - 127.0.0.1 - - [23/Oct/2025 17:25:00] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:25:19,271 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:25:19,271 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:25:19,741 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:25:19,741 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:25:19,748 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:25:27,609 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:25:27,609 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:25:28,076 - WARNING -  * Debugger is active!
+2025-10-23 17:25:28,080 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:25:55,948 - INFO - 127.0.0.1 - - [23/Oct/2025 17:25:55] "GET / HTTP/1.1" 200 -
+2025-10-23 17:26:03,186 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:26:03,191 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:26:03,191 - ERROR - Upload error
+Traceback (most recent call last):
+  File "E:\project\app_with_ranking.py", line 226, in upload_cv
+    return jsonify({
+  File "E:\project\venv\lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\tudo9\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "E:\project\venv\lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type float32 is not JSON serializable
+2025-10-23 17:26:03,195 - INFO - 127.0.0.1 - - [23/Oct/2025 17:26:03] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:27:38,144 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:27:38,145 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:27:38,146 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:27:40,151 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:27:48,288 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:27:48,288 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:27:48,925 - WARNING -  * Debugger is active!
+2025-10-23 17:27:48,930 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:27:49,228 - INFO - 127.0.0.1 - - [23/Oct/2025 17:27:49] "GET / HTTP/1.1" 200 -
+2025-10-23 17:27:56,031 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:27:56,034 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:27:56,034 - ERROR - Upload error: Object of type float32 is not JSON serializable
+2025-10-23 17:27:56,035 - INFO - 127.0.0.1 - - [23/Oct/2025 17:27:56] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 17:29:13,991 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:29:13,991 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:29:15,753 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:29:32,139 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:29:32,139 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:29:32,633 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:29:32,633 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:29:32,649 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:29:40,983 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:29:40,983 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:29:41,449 - WARNING -  * Debugger is active!
+2025-10-23 17:29:41,452 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:29:49,642 - INFO - 127.0.0.1 - - [23/Oct/2025 17:29:49] "GET / HTTP/1.1" 200 -
+2025-10-23 17:29:55,950 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:29:55,954 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:29:55,955 - INFO - 127.0.0.1 - - [23/Oct/2025 17:29:55] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:33:27,102 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:33:27,103 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:33:27,103 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:33:28,638 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:33:37,140 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:33:37,140 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:33:39,078 - WARNING -  * Debugger is active!
+2025-10-23 17:33:39,086 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:33:39,383 - INFO - 127.0.0.1 - - [23/Oct/2025 17:33:39] "GET / HTTP/1.1" 200 -
+2025-10-23 17:33:45,303 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:33:45,307 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:33:45,308 - INFO - 127.0.0.1 - - [23/Oct/2025 17:33:45] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:35:20,725 - INFO - 127.0.0.1 - - [23/Oct/2025 17:35:20] "GET / HTTP/1.1" 200 -
+2025-10-23 17:35:26,494 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:35:26,495 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:35:26,497 - INFO - 127.0.0.1 - - [23/Oct/2025 17:35:26] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:38:13,763 - INFO - 127.0.0.1 - - [23/Oct/2025 17:38:13] "GET / HTTP/1.1" 200 -
+2025-10-23 17:38:19,445 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:38:19,446 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:38:19,448 - INFO - 127.0.0.1 - - [23/Oct/2025 17:38:19] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:41:46,183 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:41:46,184 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:41:46,185 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:41:48,523 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:41:56,725 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:41:56,725 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:41:57,333 - WARNING -  * Debugger is active!
+2025-10-23 17:41:57,340 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:41:57,568 - INFO - 127.0.0.1 - - [23/Oct/2025 17:41:57] "GET / HTTP/1.1" 200 -
+2025-10-23 17:42:03,057 - INFO - \U0001f4c4 Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:42:03,060 - INFO - \U0001f3af Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:42:03,060 - INFO - 127.0.0.1 - - [23/Oct/2025 17:42:03] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:42:31,019 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:42:31,020 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:42:31,628 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:42:31,628 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:42:31,643 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:42:39,345 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:42:39,345 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:42:39,800 - WARNING -  * Debugger is active!
+2025-10-23 17:42:39,811 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:42:48,351 - INFO - 127.0.0.1 - - [23/Oct/2025 17:42:48] "GET / HTTP/1.1" 200 -
+2025-10-23 17:42:53,610 - INFO - \U0001f4c4 Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:42:53,612 - INFO - \U0001f3af Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:42:53,612 - INFO - 127.0.0.1 - - [23/Oct/2025 17:42:53] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:44:51,501 - INFO - 127.0.0.1 - - [23/Oct/2025 17:44:51] "GET / HTTP/1.1" 200 -
+2025-10-23 17:44:56,716 - INFO - \U0001f4c4 Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:44:56,720 - INFO - \U0001f3af Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:44:56,721 - INFO - 127.0.0.1 - - [23/Oct/2025 17:44:56] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:47:21,324 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:47:21,324 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:47:22,045 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:47:22,045 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:47:22,060 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:47:31,227 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:47:31,227 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:47:32,151 - WARNING -  * Debugger is active!
+2025-10-23 17:47:32,158 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:47:32,403 - INFO - 127.0.0.1 - - [23/Oct/2025 17:47:32] "GET / HTTP/1.1" 200 -
+2025-10-23 17:48:05,802 - INFO - \U0001f4c4 Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:48:05,804 - INFO - \U0001f3af Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:48:05,805 - INFO - 127.0.0.1 - - [23/Oct/2025 17:48:05] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:49:08,848 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:49:08,849 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:49:08,850 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-10-23 17:49:10,819 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:49:31,236 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:49:31,236 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:49:32,190 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 17:49:32,190 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 17:49:32,198 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 17:49:39,993 - INFO - Use pytorch device_name: cpu
+2025-10-23 17:49:39,993 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 17:49:47,511 - WARNING -  * Debugger is active!
+2025-10-23 17:49:47,517 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 17:49:47,724 - INFO - 127.0.0.1 - - [23/Oct/2025 17:49:47] "GET / HTTP/1.1" 200 -
+2025-10-23 17:49:54,982 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 17:49:54,982 - INFO - Similarity raw: [0.46560001373291016, 0.27239999175071716, 0.24570000171661377, 0.2345999926328659, 0.227400004863739, 0.21789999306201935, 0.21459999680519104, 0.2045000046491623]
+2025-10-23 17:49:54,983 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 17:49:54,983 - INFO - 127.0.0.1 - - [23/Oct/2025 17:49:54] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:55:15,487 - INFO - Uploaded CV: CVthuctap.pdf, NER: {'name': 'phát tri\u1ec3n', 'email': 'tudo9256@gmail.com', 'phone': '032004036220', 'skills': ['python', 'java', 'html', 'css', 'machine learning', 'deep learning'], 'all_names': ['phát tri\u1ec3n', 'nghi\u1ec7p trong', 's\u01b0 v\u1ec1 AI', 'nghiên c\u1ee9u', 'các mô hình h\u1ecdc', 'Machine Learning', 'vào các gi\u1ea3i', '\u0102NG Thành', 'C++ Python', 'Java HTML CSS K OTLIN', 'Làm', 'gi\u1ea3i', 'bình khá HO\u1ea0T', 'Ph\u1ee5c', 'bình lu\u1eadn', 'ngôn ng\u1eef', 'Vai trò Lên', 'các k\u1ebf ho\u1ea1ch', 'K\u1ebft Qu\u1ea3', 'hu\u1ea5n luy\u1ec7n', 'máy h\u1ecdc', 'chính xác không cao'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['032004036220']}
+2025-10-23 17:55:15,488 - INFO - Similarity raw: [0.14350000023841858, 0.14079999923706055, 0.13529999554157257, 0.1339000016450882, 0.133200004696846, 0.12389999628067017, 0.11980000138282776, 0.11699999868869781, 0.1111999973654747]
+2025-10-23 17:55:15,489 - INFO - Top matches for CVthuctap.pdf: ['Java Developer', 'Architectural Designer', 'Front-End Developer', 'Marketing Manager', 'Systems Engineer']
+2025-10-23 17:55:15,489 - INFO - 127.0.0.1 - - [23/Oct/2025 17:55:15] "POST /upload HTTP/1.1" 200 -
+2025-10-23 17:55:34,202 - INFO - 127.0.0.1 - - [23/Oct/2025 17:55:34] "GET /job_detail/96 HTTP/1.1" 200 -
+2025-10-23 18:12:27,727 - INFO - 127.0.0.1 - - [23/Oct/2025 18:12:27] "GET / HTTP/1.1" 200 -
+2025-10-23 18:12:27,749 - INFO - 127.0.0.1 - - [23/Oct/2025 18:12:27] "[33mGET /style.css HTTP/1.1[0m" 404 -
+2025-10-23 18:13:20,620 - INFO - 127.0.0.1 - - [23/Oct/2025 18:13:20] "GET / HTTP/1.1" 200 -
+2025-10-23 18:15:46,698 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:15:47,164 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-10-23 18:15:47,176 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\__init__.py', reloading
+2025-10-23 18:15:47,209 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-10-23 18:15:47,221 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\Image.py', reloading
+2025-10-23 18:15:48,498 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:15:56,915 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:15:56,916 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:15:57,381 - WARNING -  * Debugger is active!
+2025-10-23 18:15:57,384 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:15:57,608 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:15:57,609 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:15:59,563 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:16:08,260 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:16:08,261 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:16:08,755 - WARNING -  * Debugger is active!
+2025-10-23 18:16:08,762 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:18:02,397 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Ngh\u0129a \u0110ô C', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': ['java', 'sql', 'spring', 'spring boot', 'docker', 'html', 'css', 'javascript', 'jquery', 'github', 'jenkins', 'angular', 'agile', 'scrum', 'postgresql'], 'all_names': ['Ngh\u0129a \u0110ô C', 'X-Alpha', '\u0111 am mê sâu s', 'Java Developer', 'Java', 'Java', 'Java Developer', 'Java Máy \u1ea3o JVM Java', 'Ki\u1ec3m', 'HTML JQuery và', 'Docker', 'Java', 'kinh', 'sâu v \u1ec1', 'kinh', 'kinh', 'sâu v \u1ec1', 'Th\u1ef1c T\u1eadp Sinh', 'Java', 'Java', 'h\u1ee3p làm vi \u1ec7 c v', '-Tham gia vào các ho \u1ea1', '-Thích', 'phát tri', 'thu ch', 'ngh \u1ec7 s \u1eed d \u1ee5 ng', 'Java Spring', 'Mysql Oracle', 'JQuery Bootstrap', 'quy trình', 'theo mô hình Agile Scrum', '\u1eed lý k', 'V\u1ecb', 'Java Vai trò', '-Phát tri\u1ec3n các tính n \u0103 ng', 'CV \u0111\u0103 ng vi \u1ec7', 'Máy', 'JVM Java Virtual', 'Docker', 'Ch\u01a1i'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-10-23 18:18:02,397 - INFO - Similarity raw: [0.46560001373291016, 0.27239999175071716, 0.24570000171661377, 0.2345999926328659, 0.227400004863739, 0.21789999306201935, 0.21459999680519104, 0.2045000046491623]
+2025-10-23 18:18:02,398 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'UX Researcher', 'Account Manager', 'QA Analyst', 'Software Engineer']
+2025-10-23 18:18:02,399 - INFO - 127.0.0.1 - - [23/Oct/2025 18:18:02] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:20:34,511 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-10-23 18:20:34,515 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2025-10-23 18:20:34,522 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-10-23 18:20:34,526 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-10-23 18:20:34,530 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-10-23 18:20:34,538 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-10-23 18:20:34,541 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-10-23 18:20:34,550 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-10-23 18:20:36,079 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:20:45,431 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:20:45,431 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:20:45,923 - WARNING -  * Debugger is active!
+2025-10-23 18:20:45,926 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:20:46,537 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:20:46,538 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:20:46,538 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:20:48,129 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:20:56,615 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:20:56,615 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:20:57,111 - WARNING -  * Debugger is active!
+2025-10-23 18:20:57,114 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:30:48,654 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:30:48,654 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:30:49,195 - WARNING -  * Debugger is active!
+2025-10-23 18:30:49,203 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:31:48,557 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\typing.py', reloading
+2025-10-23 18:31:48,621 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\__init__.py', reloading
+2025-10-23 18:31:48,637 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\io\\__init__.py', reloading
+2025-10-23 18:31:48,645 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\io\\api.py', reloading
+2025-10-23 18:31:48,654 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\io\\parsers\\__init__.py', reloading
+2025-10-23 18:31:48,661 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\io\\parsers\\readers.py', reloading
+2025-10-23 18:31:48,759 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\_typing.py', reloading
+2025-10-23 18:31:48,804 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\collections\\__init__.py', reloading
+2025-10-23 18:31:48,812 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\collections\\abc.py', reloading
+2025-10-23 18:31:48,831 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\frame.py', reloading
+2025-10-23 18:31:49,113 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\generic.py', reloading
+2025-10-23 18:31:49,315 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\base.py', reloading
+2025-10-23 18:31:49,345 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\accessor.py', reloading
+2025-10-23 18:31:49,358 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\indexing.py', reloading
+2025-10-23 18:31:49,484 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\arraylike.py', reloading
+2025-10-23 18:31:59,734 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:31:59,734 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:32:00,192 - WARNING -  * Debugger is active!
+2025-10-23 18:32:00,196 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:32:20,704 - INFO - 127.0.0.1 - - [23/Oct/2025 18:32:20] "[33mGET /candidate HTTP/1.1[0m" 404 -
+2025-10-23 18:32:22,309 - INFO - 127.0.0.1 - - [23/Oct/2025 18:32:22] "[33mGET /candidate HTTP/1.1[0m" 404 -
+2025-10-23 18:34:37,330 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:34:37,330 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:34:37,792 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 18:34:37,792 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 18:34:37,798 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:34:45,164 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:34:45,164 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:34:45,608 - WARNING -  * Debugger is active!
+2025-10-23 18:34:45,610 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:35:33,408 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:33] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:33,479 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:35,530 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:35] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:35,546 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:36,631 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:36] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:36,649 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:36,899 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:36] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:36,916 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:37,077 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:37] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:37,092 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:37,243 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:37] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:37,257 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:39,747 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:39] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:35:39,764 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:40,262 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:40] "GET /hr HTTP/1.1" 200 -
+2025-10-23 18:35:40,280 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:40,282 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:40] "[36mGET /static/js/chart-handler.js HTTP/1.1[0m" 304 -
+2025-10-23 18:35:40,283 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:40] "[36mGET /static/js/hr.js HTTP/1.1[0m" 304 -
+2025-10-23 18:35:41,219 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:41] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:35:41,236 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:35:46,460 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:46] "GET /candidate?cv_file=nguyen-hoang-minh.pdf HTTP/1.1" 200 -
+2025-10-23 18:35:46,478 - INFO - 127.0.0.1 - - [23/Oct/2025 18:35:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-23 18:37:02,790 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:37:02,791 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:37:02,792 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:37:02,793 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:37:04,712 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:41:44,680 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:41:44,680 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:41:45,158 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 18:41:45,158 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 18:41:45,166 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:41:52,616 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:41:52,616 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:41:53,057 - WARNING -  * Debugger is active!
+2025-10-23 18:41:53,063 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:42:43,617 - INFO - 127.0.0.1 - - [23/Oct/2025 18:42:43] "GET /hr HTTP/1.1" 200 -
+2025-10-23 18:42:49,228 - INFO - 127.0.0.1 - - [23/Oct/2025 18:42:49] "GET / HTTP/1.1" 200 -
+2025-10-23 18:42:53,201 - INFO - 127.0.0.1 - - [23/Oct/2025 18:42:53] "GET /hr HTTP/1.1" 200 -
+2025-10-23 18:43:00,162 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:00] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:43:12,933 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\provider.py', reloading
+2025-10-23 18:43:12,934 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\__init__.py', reloading
+2025-10-23 18:43:12,937 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\json\\encoder.py', reloading
+2025-10-23 18:43:12,974 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:12] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-10-23 18:43:14,830 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:43:23,430 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:43:23,430 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:43:23,946 - WARNING -  * Debugger is active!
+2025-10-23 18:43:23,952 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:43:24,249 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:24] "GET /hr HTTP/1.1" 200 -
+2025-10-23 18:43:25,750 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:25] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:43:27,273 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:27] "GET /hr HTTP/1.1" 200 -
+2025-10-23 18:43:28,514 - INFO - 127.0.0.1 - - [23/Oct/2025 18:43:28] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:45:05,404 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:45:05,405 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:45:05,406 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:45:07,175 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:45:29,239 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:45:29,239 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:45:29,745 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 18:45:29,745 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 18:45:29,755 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:45:37,156 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:45:37,156 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:45:37,603 - WARNING -  * Debugger is active!
+2025-10-23 18:45:37,608 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:45:49,962 - INFO - 127.0.0.1 - - [23/Oct/2025 18:45:49] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:45:57,972 - INFO - 127.0.0.1 - - [23/Oct/2025 18:45:57] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:48:23,274 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\numpy\\linalg\\__init__.py', reloading
+2025-10-23 18:48:23,290 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py', reloading
+2025-10-23 18:48:24,700 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:48:33,244 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:48:33,244 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:48:33,733 - WARNING -  * Debugger is active!
+2025-10-23 18:48:33,737 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:48:34,331 - INFO - 127.0.0.1 - - [23/Oct/2025 18:48:34] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:48:40,415 - INFO - 127.0.0.1 - - [23/Oct/2025 18:48:40] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:50:33,115 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:50:33,116 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:50:33,116 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:50:34,534 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:50:42,924 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:50:42,924 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:50:43,520 - WARNING -  * Debugger is active!
+2025-10-23 18:50:43,529 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:50:43,809 - INFO - 127.0.0.1 - - [23/Oct/2025 18:50:43] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:50:50,076 - INFO - 127.0.0.1 - - [23/Oct/2025 18:50:50] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:52:33,112 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:52:33,113 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:52:33,114 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 18:52:34,566 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:52:43,311 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:52:43,312 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:52:43,962 - WARNING -  * Debugger is active!
+2025-10-23 18:52:43,968 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:52:44,225 - INFO - 127.0.0.1 - - [23/Oct/2025 18:52:44] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:52:50,319 - INFO - 127.0.0.1 - - [23/Oct/2025 18:52:50] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:53:06,187 - INFO - 127.0.0.1 - - [23/Oct/2025 18:53:06] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:55:37,744 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:55:37,744 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:55:38,306 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 18:55:38,306 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 18:55:38,314 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:55:45,761 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:55:45,761 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:55:46,303 - WARNING -  * Debugger is active!
+2025-10-23 18:55:46,307 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:56:02,958 - INFO - 127.0.0.1 - - [23/Oct/2025 18:56:02] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:56:09,801 - INFO - 127.0.0.1 - - [23/Oct/2025 18:56:09] "POST /upload HTTP/1.1" 200 -
+2025-10-23 18:58:30,158 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 18:58:30,159 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 18:58:30,159 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 18:58:32,187 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:58:39,973 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:58:39,973 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:58:40,416 - WARNING -  * Debugger is active!
+2025-10-23 18:58:40,419 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:58:49,083 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\thinc\\compat.py', reloading
+2025-10-23 18:58:49,084 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\thinc\\types.py', reloading
+2025-10-23 18:58:49,085 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\thinc\\config.py', reloading
+2025-10-23 18:58:49,085 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\thinc\\__init__.py', reloading
+2025-10-23 18:58:49,086 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\spacy\\compat.py', reloading
+2025-10-23 18:58:49,087 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\spacy\\errors.py', reloading
+2025-10-23 18:58:49,088 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\spacy\\__init__.py', reloading
+2025-10-23 18:58:50,690 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 18:58:58,929 - INFO - Use pytorch device_name: cpu
+2025-10-23 18:58:58,929 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 18:58:59,386 - WARNING -  * Debugger is active!
+2025-10-23 18:58:59,390 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 18:59:03,245 - INFO - 127.0.0.1 - - [23/Oct/2025 18:59:03] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 18:59:09,125 - INFO - 127.0.0.1 - - [23/Oct/2025 18:59:09] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:02:59,000 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\pprint.py', reloading
+2025-10-23 19:02:59,554 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:02:59,556 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:03:01,048 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:03:08,316 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:03:08,316 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:03:08,753 - WARNING -  * Debugger is active!
+2025-10-23 19:03:08,756 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:03:12,776 - INFO - 127.0.0.1 - - [23/Oct/2025 19:03:12] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:03:17,593 - INFO - 127.0.0.1 - - [23/Oct/2025 19:03:17] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:05:13,452 - INFO - 127.0.0.1 - - [23/Oct/2025 19:05:13] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:05:18,244 - INFO - 127.0.0.1 - - [23/Oct/2025 19:05:18] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:10:33,582 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:10:33,583 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:10:33,584 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:10:35,410 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:10:42,521 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:10:42,521 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:10:43,012 - WARNING -  * Debugger is active!
+2025-10-23 19:10:43,015 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:10:48,202 - INFO - 127.0.0.1 - - [23/Oct/2025 19:10:48] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:10:55,278 - INFO - 127.0.0.1 - - [23/Oct/2025 19:10:55] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:11:37,798 - INFO - 127.0.0.1 - - [23/Oct/2025 19:11:37] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:12:04,590 - INFO - 127.0.0.1 - - [23/Oct/2025 19:12:04] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:12:09,737 - INFO - 127.0.0.1 - - [23/Oct/2025 19:12:09] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:13:25,996 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:13:25,997 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:13:25,999 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:13:27,399 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:13:34,985 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:13:34,985 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:13:35,508 - WARNING -  * Debugger is active!
+2025-10-23 19:13:35,514 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:13:35,721 - INFO - 127.0.0.1 - - [23/Oct/2025 19:13:35] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:13:41,129 - INFO - 127.0.0.1 - - [23/Oct/2025 19:13:41] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:13:52,037 - INFO - 127.0.0.1 - - [23/Oct/2025 19:13:52] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:15:52,941 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:15:52,942 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:15:54,893 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:16:02,806 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:16:02,806 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:16:03,326 - WARNING -  * Debugger is active!
+2025-10-23 19:16:03,330 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:16:04,246 - INFO - 127.0.0.1 - - [23/Oct/2025 19:16:04] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:16:10,320 - INFO - 127.0.0.1 - - [23/Oct/2025 19:16:10] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:16:14,688 - INFO - 127.0.0.1 - - [23/Oct/2025 19:16:14] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:16:21,695 - INFO - 127.0.0.1 - - [23/Oct/2025 19:16:21] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:17:59,191 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\pathlib.py', reloading
+2025-10-23 19:17:59,418 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\docx\\__init__.py', reloading
+2025-10-23 19:17:59,428 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\docx\\api.py', reloading
+2025-10-23 19:17:59,440 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-10-23 19:17:59,445 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PIL\\Image.py', reloading
+2025-10-23 19:18:00,187 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:19:12,680 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:19:12,680 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:19:13,213 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 19:19:13,214 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 19:19:13,222 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:19:20,560 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:19:20,560 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:19:21,015 - WARNING -  * Debugger is active!
+2025-10-23 19:19:21,018 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:19:21,181 - INFO - 127.0.0.1 - - [23/Oct/2025 19:19:21] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:19:28,676 - INFO - 127.0.0.1 - - [23/Oct/2025 19:19:28] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:21:26,317 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:21:26,318 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:21:27,590 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:21:35,956 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:21:35,956 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:21:36,913 - WARNING -  * Debugger is active!
+2025-10-23 19:21:36,920 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:21:37,183 - INFO - 127.0.0.1 - - [23/Oct/2025 19:21:37] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:21:42,155 - INFO - 127.0.0.1 - - [23/Oct/2025 19:21:42] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:21:49,376 - INFO - 127.0.0.1 - - [23/Oct/2025 19:21:49] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:23:10,630 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:23:10,631 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:23:10,633 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:23:12,863 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:23:20,544 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:23:20,544 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:23:21,096 - WARNING -  * Debugger is active!
+2025-10-23 19:23:21,099 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:23:21,266 - INFO - 127.0.0.1 - - [23/Oct/2025 19:23:21] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:23:25,806 - INFO - 127.0.0.1 - - [23/Oct/2025 19:23:25] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:24:09,317 - INFO - 127.0.0.1 - - [23/Oct/2025 19:24:09] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:24:38,372 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:24:38,373 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:24:38,373 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 19:24:39,371 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:24:46,730 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:24:46,730 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:24:47,199 - WARNING -  * Debugger is active!
+2025-10-23 19:24:47,202 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:24:47,361 - INFO - 127.0.0.1 - - [23/Oct/2025 19:24:47] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:24:54,046 - INFO - 127.0.0.1 - - [23/Oct/2025 19:24:54] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:25:00,120 - INFO - 127.0.0.1 - - [23/Oct/2025 19:25:00] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:25:30,706 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:25:30,706 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:25:31,166 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 19:25:31,166 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 19:25:31,174 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:25:37,694 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:25:37,694 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:25:38,158 - WARNING -  * Debugger is active!
+2025-10-23 19:25:38,160 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:27:16,950 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pip\\__pip-runner__.py', reloading
+2025-10-23 19:27:17,943 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:27:25,041 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:27:25,042 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:27:25,510 - WARNING -  * Debugger is active!
+2025-10-23 19:27:25,513 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:27:27,520 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pip\\_vendor\\pyproject_hooks\\_in_process\\_in_process.py', reloading
+2025-10-23 19:27:28,771 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:27:36,547 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:27:36,547 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:27:37,164 - WARNING -  * Debugger is active!
+2025-10-23 19:27:37,168 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:31:46,670 - INFO -  * Detected change in 'E:\\project\\train_ranking.py', reloading
+2025-10-23 19:31:46,776 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\SentenceTransformer.py', reloading
+2025-10-23 19:31:46,782 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\readers\\__init__.py', reloading
+2025-10-23 19:31:46,788 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\readers\\InputExample.py', reloading
+2025-10-23 19:31:46,796 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\losses\\__init__.py', reloading
+2025-10-23 19:31:46,810 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\evaluation\\__init__.py', reloading
+2025-10-23 19:31:46,816 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\utils\\__init__.py', reloading
+2025-10-23 19:31:46,829 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\utils\\data\\__init__.py', reloading
+2025-10-23 19:31:46,840 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\torch\\utils\\data\\dataloader.py', reloading
+2025-10-23 19:31:47,942 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:31:55,960 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:31:55,960 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:31:56,542 - WARNING -  * Debugger is active!
+2025-10-23 19:31:56,546 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:37:29,428 - INFO - 127.0.0.1 - - [23/Oct/2025 19:37:29] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:37:35,437 - INFO - 127.0.0.1 - - [23/Oct/2025 19:37:35] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:37:42,618 - INFO - 127.0.0.1 - - [23/Oct/2025 19:37:42] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:39:43,686 - WARNING - \u26a0\ufe0f Error reading ./uploads\cv.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-10-23 19:39:43,687 - INFO - 127.0.0.1 - - [23/Oct/2025 19:39:43] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-23 19:45:38,274 - INFO - 127.0.0.1 - - [23/Oct/2025 19:45:38] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:46:25,633 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-10-23 19:46:25,638 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2025-10-23 19:46:25,644 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-10-23 19:46:25,650 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-10-23 19:46:25,656 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-10-23 19:46:25,663 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-10-23 19:46:25,665 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-10-23 19:46:25,674 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\json\\__init__.py', reloading
+2025-10-23 19:46:25,684 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-10-23 19:46:25,694 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\__init__.py', reloading
+2025-10-23 19:46:25,696 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\_reader.py', reloading
+2025-10-23 19:46:27,277 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 19:46:35,266 - INFO - Use pytorch device_name: cpu
+2025-10-23 19:46:35,266 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 19:46:35,935 - WARNING -  * Debugger is active!
+2025-10-23 19:46:35,939 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 19:48:28,013 - INFO - 127.0.0.1 - - [23/Oct/2025 19:48:28] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:48:34,809 - INFO - 127.0.0.1 - - [23/Oct/2025 19:48:34] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:48:44,666 - INFO - 127.0.0.1 - - [23/Oct/2025 19:48:44] "POST /upload HTTP/1.1" 200 -
+2025-10-23 19:52:58,131 - INFO - 127.0.0.1 - - [23/Oct/2025 19:52:58] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:53:42,353 - INFO - 127.0.0.1 - - [23/Oct/2025 19:53:42] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:53:54,649 - INFO - 127.0.0.1 - - [23/Oct/2025 19:53:54] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:53:59,719 - INFO - 127.0.0.1 - - [23/Oct/2025 19:53:59] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:54:00,584 - INFO - 127.0.0.1 - - [23/Oct/2025 19:54:00] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:54:04,399 - INFO - 127.0.0.1 - - [23/Oct/2025 19:54:04] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 19:54:05,810 - INFO - 127.0.0.1 - - [23/Oct/2025 19:54:05] "GET /hr HTTP/1.1" 200 -
+2025-10-23 19:54:49,689 - INFO - 127.0.0.1 - - [23/Oct/2025 19:54:49] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 19:56:23,617 - INFO - 127.0.0.1 - - [23/Oct/2025 19:56:23] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 20:00:19,658 - INFO -  * Detected change in 'E:\\project\\hr_matching.py', reloading
+2025-10-23 20:00:20,739 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:00:28,393 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:00:28,393 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:00:28,891 - WARNING -  * Debugger is active!
+2025-10-23 20:00:28,897 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:01:46,768 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\os.py', reloading
+2025-10-23 20:01:46,774 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\posixpath.py', reloading
+2025-10-23 20:01:46,775 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\ntpath.py', reloading
+2025-10-23 20:01:46,783 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\genericpath.py', reloading
+2025-10-23 20:01:48,704 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:01:55,634 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:01:55,635 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:01:56,161 - WARNING -  * Debugger is active!
+2025-10-23 20:01:56,165 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:05:04,048 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-10-23 20:05:04,073 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-10-23 20:05:04,090 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-10-23 20:05:04,113 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\typing.py', reloading
+2025-10-23 20:05:05,556 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:05:13,013 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:05:13,013 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:05:28,062 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:05:28,062 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:05:28,506 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 20:05:28,506 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 20:05:28,517 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:05:35,024 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:05:35,024 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:05:35,459 - WARNING -  * Debugger is active!
+2025-10-23 20:05:35,464 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:06:31,723 - INFO - 127.0.0.1 - - [23/Oct/2025 20:06:31] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:07:24,465 - INFO - 127.0.0.1 - - [23/Oct/2025 20:07:24] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 20:07:51,511 - INFO - 127.0.0.1 - - [23/Oct/2025 20:07:51] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 20:07:57,753 - INFO - 127.0.0.1 - - [23/Oct/2025 20:07:57] "POST /upload HTTP/1.1" 200 -
+2025-10-23 20:10:05,901 - INFO - 127.0.0.1 - - [23/Oct/2025 20:10:05] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:11:19,936 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:11:19,937 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:11:19,938 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:11:20,734 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:11:28,333 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:11:28,333 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:11:28,915 - WARNING -  * Debugger is active!
+2025-10-23 20:11:28,923 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:12:09,498 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:12:09,498 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:12:09,500 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:12:09,501 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:12:11,180 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:13:02,481 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:13:02,481 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:13:03,100 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 20:13:03,100 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 20:13:03,107 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:13:10,388 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:13:10,388 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:13:10,830 - WARNING -  * Debugger is active!
+2025-10-23 20:13:10,834 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:13:25,387 - INFO - 127.0.0.1 - - [23/Oct/2025 20:13:25] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:13:27,577 - INFO - 127.0.0.1 - - [23/Oct/2025 20:13:27] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:14:32,945 - INFO - 127.0.0.1 - - [23/Oct/2025 20:14:32] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:14:34,997 - INFO - 127.0.0.1 - - [23/Oct/2025 20:14:34] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 20:14:41,475 - INFO - 127.0.0.1 - - [23/Oct/2025 20:14:41] "POST /upload HTTP/1.1" 200 -
+2025-10-23 20:14:50,602 - INFO - 127.0.0.1 - - [23/Oct/2025 20:14:50] "POST /upload HTTP/1.1" 200 -
+2025-10-23 20:14:55,174 - INFO - 127.0.0.1 - - [23/Oct/2025 20:14:55] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:17:06,144 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\__init__.py', reloading
+2025-10-23 20:17:06,806 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:17:06,808 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 20:17:08,232 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 20:17:15,937 - INFO - Use pytorch device_name: cpu
+2025-10-23 20:17:15,937 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 20:17:16,448 - WARNING -  * Debugger is active!
+2025-10-23 20:17:16,452 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 20:18:38,315 - INFO - 127.0.0.1 - - [23/Oct/2025 20:18:38] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:19:37,314 - INFO - 127.0.0.1 - - [23/Oct/2025 20:19:37] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:19:38,712 - INFO - 127.0.0.1 - - [23/Oct/2025 20:19:38] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 20:19:43,861 - WARNING - \u26a0\ufe0f Error reading ./uploads\cv.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-10-23 20:19:43,862 - INFO - 127.0.0.1 - - [23/Oct/2025 20:19:43] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-23 20:19:51,653 - INFO - 127.0.0.1 - - [23/Oct/2025 20:19:51] "POST /upload HTTP/1.1" 200 -
+2025-10-23 20:19:55,790 - INFO - 127.0.0.1 - - [23/Oct/2025 20:19:55] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:20:25,069 - INFO - 127.0.0.1 - - [23/Oct/2025 20:20:25] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 20:21:05,091 - INFO - 127.0.0.1 - - [23/Oct/2025 20:21:05] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 20:21:24,505 - INFO - 127.0.0.1 - - [23/Oct/2025 20:21:24] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 20:26:15,067 - INFO - 127.0.0.1 - - [23/Oct/2025 20:26:15] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 20:26:21,365 - INFO - 127.0.0.1 - - [23/Oct/2025 20:26:21] "POST /upload HTTP/1.1" 200 -
+2025-10-23 20:28:47,748 - INFO - 127.0.0.1 - - [23/Oct/2025 20:28:47] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:36:59,350 - INFO - 127.0.0.1 - - [23/Oct/2025 20:36:59] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:37:01,377 - INFO - 127.0.0.1 - - [23/Oct/2025 20:37:01] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:37:03,781 - INFO - 127.0.0.1 - - [23/Oct/2025 20:37:03] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 20:37:12,371 - INFO - 127.0.0.1 - - [23/Oct/2025 20:37:12] "GET /hr HTTP/1.1" 200 -
+2025-10-23 20:37:20,628 - INFO - 127.0.0.1 - - [23/Oct/2025 20:37:20] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:33:14,563 - INFO - Use pytorch device_name: cpu
+2025-10-23 22:33:14,563 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 22:33:15,060 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 22:33:15,060 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 22:33:15,069 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 22:33:22,888 - INFO - Use pytorch device_name: cpu
+2025-10-23 22:33:22,888 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 22:33:23,384 - WARNING -  * Debugger is active!
+2025-10-23 22:33:23,391 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 22:33:32,114 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:32] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:33:35,197 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:35] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:33:39,590 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:39] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:33:42,722 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:42] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:33:43,578 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:43] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:33:49,580 - INFO - 127.0.0.1 - - [23/Oct/2025 22:33:49] "POST /upload HTTP/1.1" 200 -
+2025-10-23 22:35:00,082 - INFO - 127.0.0.1 - - [23/Oct/2025 22:35:00] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:35:06,329 - INFO - 127.0.0.1 - - [23/Oct/2025 22:35:06] "GET / HTTP/1.1" 200 -
+2025-10-23 22:35:09,689 - INFO - 127.0.0.1 - - [23/Oct/2025 22:35:09] "GET / HTTP/1.1" 200 -
+2025-10-23 22:40:34,954 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 22:40:34,955 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 22:40:35,936 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 22:40:43,932 - INFO - Use pytorch device_name: cpu
+2025-10-23 22:40:43,932 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 22:40:44,432 - WARNING -  * Debugger is active!
+2025-10-23 22:40:44,435 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 22:41:44,302 - INFO - 127.0.0.1 - - [23/Oct/2025 22:41:44] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:41:45,273 - INFO - 127.0.0.1 - - [23/Oct/2025 22:41:45] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:41:45,292 - INFO - 127.0.0.1 - - [23/Oct/2025 22:41:45] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:42:01,003 - INFO - 127.0.0.1 - - [23/Oct/2025 22:42:01] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:42:15,985 - INFO - 127.0.0.1 - - [23/Oct/2025 22:42:15] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:42:30,985 - INFO - 127.0.0.1 - - [23/Oct/2025 22:42:30] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:42:46,000 - INFO - 127.0.0.1 - - [23/Oct/2025 22:42:46] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:00,993 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:00] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:15,985 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:15] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:30,991 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:30] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:45,304 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:45] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:48,520 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:48] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:43:48,541 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:48] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:43:57,191 - INFO - 127.0.0.1 - - [23/Oct/2025 22:43:57] "POST /upload HTTP/1.1" 200 -
+2025-10-23 22:44:09,235 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:09] "GET / HTTP/1.1" 200 -
+2025-10-23 22:44:33,669 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:33] "GET / HTTP/1.1" 200 -
+2025-10-23 22:44:34,776 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:34] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:44:34,804 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:34] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:44:36,625 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:36] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:44:37,296 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:37] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:44:37,455 - INFO - 127.0.0.1 - - [23/Oct/2025 22:44:37] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:45:14,754 - INFO - 127.0.0.1 - - [23/Oct/2025 22:45:14] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:45:14,783 - INFO - 127.0.0.1 - - [23/Oct/2025 22:45:14] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:45:29,994 - INFO - 127.0.0.1 - - [23/Oct/2025 22:45:29] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:45:44,996 - INFO - 127.0.0.1 - - [23/Oct/2025 22:45:44] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:45:59,995 - INFO - 127.0.0.1 - - [23/Oct/2025 22:45:59] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:46:15,000 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:15] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:46:29,992 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:29] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:46:44,993 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:44] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:46:46,493 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:46] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:46:48,819 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:48] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:46:51,012 - INFO - 127.0.0.1 - - [23/Oct/2025 22:46:51] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:47:25,587 - INFO - 127.0.0.1 - - [23/Oct/2025 22:47:25] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 22:47:41,870 - INFO - 127.0.0.1 - - [23/Oct/2025 22:47:41] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:49:45,238 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:45] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:49:47,434 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:47] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:49:47,458 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:47] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:49:49,341 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:49] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:49:49,359 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:49] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:49:58,170 - INFO - 127.0.0.1 - - [23/Oct/2025 22:49:58] "POST /upload HTTP/1.1" 200 -
+2025-10-23 22:50:04,366 - INFO - 127.0.0.1 - - [23/Oct/2025 22:50:04] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:50:19,993 - INFO - 127.0.0.1 - - [23/Oct/2025 22:50:19] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:50:34,990 - INFO - 127.0.0.1 - - [23/Oct/2025 22:50:34] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:50:49,998 - INFO - 127.0.0.1 - - [23/Oct/2025 22:50:49] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:05,001 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:05] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:19,991 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:19] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:35,003 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:35] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:39,476 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:39] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:51:39,495 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:39] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:41,624 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:41] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:51:41,646 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:41] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:43,522 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:43] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:51:44,834 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:44] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:51:44,851 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:44] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:51:50,897 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:50] "POST /upload HTTP/1.1" 200 -
+2025-10-23 22:51:59,993 - INFO - 127.0.0.1 - - [23/Oct/2025 22:51:59] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:52:14,860 - INFO - 127.0.0.1 - - [23/Oct/2025 22:52:14] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:52:29,861 - INFO - 127.0.0.1 - - [23/Oct/2025 22:52:29] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:52:44,857 - INFO - 127.0.0.1 - - [23/Oct/2025 22:52:44] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:52:59,991 - INFO - 127.0.0.1 - - [23/Oct/2025 22:52:59] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:53:14,995 - INFO - 127.0.0.1 - - [23/Oct/2025 22:53:14] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:53:29,999 - INFO - 127.0.0.1 - - [23/Oct/2025 22:53:29] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:53:45,004 - INFO - 127.0.0.1 - - [23/Oct/2025 22:53:45] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:54:45,995 - INFO - 127.0.0.1 - - [23/Oct/2025 22:54:45] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:55:13,943 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 22:55:13,943 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 22:55:13,944 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 22:55:15,772 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 22:55:23,036 - INFO - Use pytorch device_name: cpu
+2025-10-23 22:55:23,036 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 22:55:23,526 - WARNING -  * Debugger is active!
+2025-10-23 22:55:23,530 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 22:55:23,692 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:23] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:55:23,694 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:23] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:55:23,718 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:23] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:55:31,538 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:31] "POST /upload HTTP/1.1" 200 -
+2025-10-23 22:55:39,003 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:39] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:55:53,996 - INFO - 127.0.0.1 - - [23/Oct/2025 22:55:53] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:56:08,987 - INFO - 127.0.0.1 - - [23/Oct/2025 22:56:08] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:56:23,718 - INFO - 127.0.0.1 - - [23/Oct/2025 22:56:23] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:56:24,027 - INFO - 127.0.0.1 - - [23/Oct/2025 22:56:24] "GET /hr HTTP/1.1" 200 -
+2025-10-23 22:56:42,992 - INFO - 127.0.0.1 - - [23/Oct/2025 22:56:42] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:56:57,993 - INFO - 127.0.0.1 - - [23/Oct/2025 22:56:57] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:57:12,060 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:12] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:57:12,703 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:12] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 22:57:12,729 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:12] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:57:27,991 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:27] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:57:43,000 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:42] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:57:58,002 - INFO - 127.0.0.1 - - [23/Oct/2025 22:57:58] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:58:12,998 - INFO - 127.0.0.1 - - [23/Oct/2025 22:58:12] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:58:28,003 - INFO - 127.0.0.1 - - [23/Oct/2025 22:58:28] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:58:42,998 - INFO - 127.0.0.1 - - [23/Oct/2025 22:58:42] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:58:57,991 - INFO - 127.0.0.1 - - [23/Oct/2025 22:58:57] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 22:59:46,995 - INFO - 127.0.0.1 - - [23/Oct/2025 22:59:46] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:00:46,987 - INFO - 127.0.0.1 - - [23/Oct/2025 23:00:46] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:00:56,375 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:00:56,376 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:00:56,376 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:00:57,871 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:01:15,994 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:01:15,994 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:01:16,477 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:01:16,477 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:01:16,490 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:01:23,178 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:01:23,178 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:01:23,610 - WARNING -  * Debugger is active!
+2025-10-23 23:01:23,615 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:01:25,819 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:25] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:26,704 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:26] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:26,735 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:26] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:27,405 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:27,428 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:27,634 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:27,651 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:27,820 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:27,840 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:27,992 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:27] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:28,009 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:28] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:35,050 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:35] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:01:43,012 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:43] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:01:47,666 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:47] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:01:50,702 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:50] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 23:01:55,422 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:55] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:01:55,444 - INFO - 127.0.0.1 - - [23/Oct/2025 23:01:55] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:02:10,994 - INFO - 127.0.0.1 - - [23/Oct/2025 23:02:10] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:02:25,992 - INFO - 127.0.0.1 - - [23/Oct/2025 23:02:25] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:02:40,987 - INFO - 127.0.0.1 - - [23/Oct/2025 23:02:40] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:02:56,003 - INFO - 127.0.0.1 - - [23/Oct/2025 23:02:56] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:03:06,149 - INFO - 127.0.0.1 - - [23/Oct/2025 23:03:06] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:03:06,169 - INFO - 127.0.0.1 - - [23/Oct/2025 23:03:06] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:05:10,620 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:05:10,620 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:05:11,111 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:05:11,111 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:05:11,120 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:05:18,746 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:05:18,746 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:05:19,184 - WARNING -  * Debugger is active!
+2025-10-23 23:05:19,188 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:06:36,270 - INFO - 127.0.0.1 - - [23/Oct/2025 23:06:36] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:06:41,322 - INFO - 127.0.0.1 - - [23/Oct/2025 23:06:41] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:06:41,346 - INFO - 127.0.0.1 - - [23/Oct/2025 23:06:41] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:06:52,210 - INFO -  * Detected change in 'C:\\Users\\tudo9\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\datetime.py', reloading
+2025-10-23 23:06:53,645 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:07:01,084 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:07:01,084 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:07:02,032 - WARNING -  * Debugger is active!
+2025-10-23 23:07:02,035 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:07:02,192 - INFO - 127.0.0.1 - - [23/Oct/2025 23:07:02] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:07:11,986 - INFO - 127.0.0.1 - - [23/Oct/2025 23:07:11] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:07:26,984 - INFO - 127.0.0.1 - - [23/Oct/2025 23:07:26] "GET /dashboard_stats HTTP/1.1" 200 -
+2025-10-23 23:07:28,076 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:07:28,076 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:07:28,077 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:07:29,666 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:07:36,597 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:07:36,597 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:07:37,111 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:07:37,111 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:07:37,111 - INFO - Scheduler started
+2025-10-23 23:07:37,892 - WARNING -  * Debugger is active!
+2025-10-23 23:07:37,895 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:09:01,363 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:09:01,363 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:09:01,888 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:09:01,888 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:09:01,888 - INFO - Scheduler started
+2025-10-23 23:09:02,776 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:09:02,777 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:09:02,791 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:09:10,772 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:09:10,772 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:09:11,335 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:09:11,335 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:09:11,335 - INFO - Scheduler started
+2025-10-23 23:09:12,503 - WARNING -  * Debugger is active!
+2025-10-23 23:09:12,507 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:09:21,558 - INFO - 127.0.0.1 - - [23/Oct/2025 23:09:21] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:09:22,983 - INFO - 127.0.0.1 - - [23/Oct/2025 23:09:22] "[33mGET /candidate HTTP/1.1[0m" 404 -
+2025-10-23 23:09:24,239 - INFO - 127.0.0.1 - - [23/Oct/2025 23:09:24] "[33mGET /candidate HTTP/1.1[0m" 404 -
+2025-10-23 23:09:33,844 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:09:33,845 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:09:33,846 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:09:33,846 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:09:35,898 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:09:50,884 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:09:50,884 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:09:51,411 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:09:51,412 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:09:51,412 - INFO - Scheduler started
+2025-10-23 23:09:52,265 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:09:52,265 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:09:52,282 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:10:00,106 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:10:00,106 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:10:00,567 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:10:00,567 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:10:00,567 - INFO - Scheduler started
+2025-10-23 23:10:01,439 - WARNING -  * Debugger is active!
+2025-10-23 23:10:01,442 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:10:06,537 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:06] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:10:06,552 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:06] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:10:13,908 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:13] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:10:21,555 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:21] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:10:22,481 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:22] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:10:22,518 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:22] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:10:38,989 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:38] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:10:39,024 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:39] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:10:57,984 - INFO - 127.0.0.1 - - [23/Oct/2025 23:10:57] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:11:12,984 - INFO - 127.0.0.1 - - [23/Oct/2025 23:11:12] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:11:27,991 - INFO - 127.0.0.1 - - [23/Oct/2025 23:11:27] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:11:42,984 - INFO - 127.0.0.1 - - [23/Oct/2025 23:11:42] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:11:48,438 - INFO - 127.0.0.1 - - [23/Oct/2025 23:11:48] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:11:48,474 - INFO - 127.0.0.1 - - [23/Oct/2025 23:11:48] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:12:06,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:06] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:12:21,858 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:21] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:12:21,874 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:21] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:12:24,528 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:24] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:12:24,566 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:24] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:12:26,655 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:26] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:12:44,995 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:44] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:12:59,993 - INFO - 127.0.0.1 - - [23/Oct/2025 23:12:59] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:13:15,000 - INFO - 127.0.0.1 - - [23/Oct/2025 23:13:15] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:13:29,984 - INFO - 127.0.0.1 - - [23/Oct/2025 23:13:29] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:13:44,995 - INFO - 127.0.0.1 - - [23/Oct/2025 23:13:44] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:13:59,999 - INFO - 127.0.0.1 - - [23/Oct/2025 23:13:59] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:14:14,988 - INFO - 127.0.0.1 - - [23/Oct/2025 23:14:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:14:29,999 - INFO - 127.0.0.1 - - [23/Oct/2025 23:14:29] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:14:46,991 - INFO - 127.0.0.1 - - [23/Oct/2025 23:14:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:15:46,986 - INFO - 127.0.0.1 - - [23/Oct/2025 23:15:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:15:51,947 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-10-23 23:15:51,948 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-10-23 23:15:52,847 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:16:00,201 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:16:00,201 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:16:00,663 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:16:00,663 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:16:00,663 - INFO - Scheduler started
+2025-10-23 23:16:01,507 - WARNING -  * Debugger is active!
+2025-10-23 23:16:01,513 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:16:22,557 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:16:22,558 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:16:22,558 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:16:23,366 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:16:30,561 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:16:30,561 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:16:31,008 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:16:31,008 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:16:31,008 - INFO - Scheduler started
+2025-10-23 23:18:59,811 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:18:59,811 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:19:00,309 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:19:00,309 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:19:00,309 - INFO - Scheduler started
+2025-10-23 23:19:01,120 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:19:01,120 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:19:01,134 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:19:07,934 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:19:07,934 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:19:08,363 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:19:08,363 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:19:08,363 - INFO - Scheduler started
+2025-10-23 23:19:09,094 - WARNING -  * Debugger is active!
+2025-10-23 23:19:09,097 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:19:16,747 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:16] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:19:16,789 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:16] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:19:18,539 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:18] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:19:20,833 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:20] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:19:20,854 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:19:21,941 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:21] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:19:22,677 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:22] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:19:22,705 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:22] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:19:23,248 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:23] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:19:23,762 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:23] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:19:23,790 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:23] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:19:24,501 - INFO - 127.0.0.1 - - [23/Oct/2025 23:19:24] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:22:05,378 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:05] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:22:06,558 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2025-10-23 23:22:06,559 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-10-23 23:22:06,561 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-10-23 23:22:06,564 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\routing\\map.py', reloading
+2025-10-23 23:22:06,587 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:06] "[35m[1mGET /candidate HTTP/1.1[0m" 500 -
+2025-10-23 23:22:06,693 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:06] "GET /candidate?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-23 23:22:06,695 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:06] "GET /candidate?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-23 23:22:06,754 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:06] "GET /candidate?__debugger__=yes&cmd=resource&f=console.png&s=xTtPr2PG6CHnBgC2GssF HTTP/1.1" 200 -
+2025-10-23 23:22:06,767 - INFO - 127.0.0.1 - - [23/Oct/2025 23:22:06] "GET /candidate?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-23 23:22:07,651 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:22:14,582 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:22:14,582 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:22:15,047 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:22:15,048 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:22:15,048 - INFO - Scheduler started
+2025-10-23 23:22:16,022 - WARNING -  * Debugger is active!
+2025-10-23 23:22:16,028 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:23:56,860 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-10-23 23:23:56,888 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-10-23 23:23:56,897 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-10-23 23:23:56,911 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-10-23 23:23:56,917 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-10-23 23:23:58,047 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:24:05,456 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:24:05,457 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:24:05,917 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:24:05,917 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:24:05,917 - INFO - Scheduler started
+2025-10-23 23:24:06,839 - WARNING -  * Debugger is active!
+2025-10-23 23:24:06,845 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:25:22,384 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:25:22,385 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:25:24,579 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:25:31,718 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:25:31,718 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:25:32,197 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:25:32,198 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:25:32,198 - INFO - Scheduler started
+2025-10-23 23:25:32,999 - WARNING -  * Debugger is active!
+2025-10-23 23:25:33,003 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:25:33,329 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:33] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:25:33,357 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:25:36,485 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:36] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:25:36,525 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:36] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:25:41,770 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:41] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:25:48,360 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:48] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:25:55,682 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:55] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:25:55,722 - INFO - 127.0.0.1 - - [23/Oct/2025 23:25:55] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:26:02,167 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:02] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:04,754 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:04] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:26:04,779 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:04] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:26:05,876 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:05] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:26:05,915 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:05] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:26:10,026 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:10] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:14,210 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:14] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:14,882 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:14] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:26:14,910 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:26:16,170 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:16] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:16,925 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:16] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:26:16,955 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:16] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:26:17,579 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:17] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:18,331 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:18] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:26:18,360 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:26:25,883 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:25] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:26:25,923 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:25] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:26:27,357 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:27] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:26:27,395 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:27] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:26:30,269 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:30] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:31,557 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:31] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:26:33,251 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:33] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:26:33,281 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:26:38,181 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:38] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:26:48,285 - INFO - 127.0.0.1 - - [23/Oct/2025 23:26:48] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:27:03,285 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:03] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:27:11,982 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:11] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:27:18,277 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:27:31,829 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:31] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:27:33,283 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:27:42,910 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:42] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:27:42,950 - INFO - 127.0.0.1 - - [23/Oct/2025 23:27:42] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:28:00,864 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:00] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:28:00,900 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:00] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:28:06,605 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:06] "GET /hot_jobs?months=2&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:28:16,430 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:16] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:28:27,099 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:27] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:28:29,393 - INFO - 127.0.0.1 - - [23/Oct/2025 23:28:29] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:29:04,040 - INFO - 127.0.0.1 - - [23/Oct/2025 23:29:04] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:29:19,712 - INFO - 127.0.0.1 - - [23/Oct/2025 23:29:19] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:29:57,608 - INFO - 127.0.0.1 - - [23/Oct/2025 23:29:57] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:30:08,605 - INFO - 127.0.0.1 - - [23/Oct/2025 23:30:08] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:30:20,340 - INFO - 127.0.0.1 - - [23/Oct/2025 23:30:20] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:30:20,360 - INFO - 127.0.0.1 - - [23/Oct/2025 23:30:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:30:35,995 - INFO - 127.0.0.1 - - [23/Oct/2025 23:30:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:30:50,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:30:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:31:05,995 - INFO - 127.0.0.1 - - [23/Oct/2025 23:31:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:31:13,651 - INFO - 127.0.0.1 - - [23/Oct/2025 23:31:13] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:31:13,669 - INFO - 127.0.0.1 - - [23/Oct/2025 23:31:13] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:31:15,447 - INFO - 127.0.0.1 - - [23/Oct/2025 23:31:15] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:31:24,078 - INFO - 127.0.0.1 - - [23/Oct/2025 23:31:24] "[33mPOST /upload_job HTTP/1.1[0m" 404 -
+2025-10-23 23:32:10,842 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\__init__.py', reloading
+2025-10-23 23:32:10,844 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\sentence_transformers\\SentenceTransformer.py', reloading
+2025-10-23 23:32:10,870 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-10-23 23:32:10,883 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\__init__.py', reloading
+2025-10-23 23:32:10,886 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\PyPDF2\\_reader.py', reloading
+2025-10-23 23:32:12,613 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:32:19,901 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:32:19,901 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:32:20,415 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:32:20,415 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:32:20,415 - INFO - Scheduler started
+2025-10-23 23:32:21,338 - WARNING -  * Debugger is active!
+2025-10-23 23:32:21,342 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:32:23,808 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\__init__.py', reloading
+2025-10-23 23:32:23,812 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\core\\api.py', reloading
+2025-10-23 23:32:23,820 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\_libs\\__init__.py', reloading
+2025-10-23 23:32:23,823 - INFO -  * Detected change in 'E:\\project\\venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\__init__.py', reloading
+2025-10-23 23:32:24,631 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:32:32,038 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:32:32,038 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:32:32,577 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:32:32,577 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:32:32,577 - INFO - Scheduler started
+2025-10-23 23:32:33,372 - WARNING -  * Debugger is active!
+2025-10-23 23:32:33,375 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:32:34,540 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:32:34,540 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:32:34,541 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2025-10-23 23:32:35,437 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:34:55,981 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:34:55,981 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:34:56,528 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:34:56,528 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:34:56,528 - INFO - Scheduler started
+2025-10-23 23:34:57,333 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.187:5000
+2025-10-23 23:34:57,333 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 23:34:57,347 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-23 23:35:04,439 - INFO - Use pytorch device_name: cpu
+2025-10-23 23:35:04,439 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-23 23:35:04,890 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-23 23:35:04,890 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-23 23:35:04,890 - INFO - Scheduler started
+2025-10-23 23:35:05,719 - WARNING -  * Debugger is active!
+2025-10-23 23:35:05,722 - INFO -  * Debugger PIN: 960-560-375
+2025-10-23 23:35:05,888 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:05] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:35:06,881 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:06] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:35:06,921 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:06] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:35:08,714 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:08] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:35:08,755 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:08] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:35:11,105 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:11] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:35:12,729 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:12] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:35:12,763 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:12] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:35:19,133 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:19] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:35:27,755 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:27] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:35:34,800 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:34] "POST /upload HTTP/1.1" 200 -
+2025-10-23 23:35:37,849 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:37] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:35:37,886 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:37] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:35:42,207 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:42] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:35:50,918 - INFO - 127.0.0.1 - - [23/Oct/2025 23:35:50] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 23:36:21,736 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:21] "POST /upload_job HTTP/1.1" 200 -
+2025-10-23 23:36:26,310 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:26] "GET /hr HTTP/1.1" 200 -
+2025-10-23 23:36:28,700 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:28] "GET /candidate HTTP/1.1" 200 -
+2025-10-23 23:36:28,720 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:28] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:36:30,789 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:30] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-23 23:36:30,830 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:30] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-23 23:36:49,987 - INFO - 127.0.0.1 - - [23/Oct/2025 23:36:49] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:37:04,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:37:04] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:37:19,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:37:19] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:37:34,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:37:34] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:37:49,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:37:49] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:38:04,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:38:04] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:38:19,988 - INFO - 127.0.0.1 - - [23/Oct/2025 23:38:19] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:38:46,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:38:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:39:46,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:39:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:40:46,991 - INFO - 127.0.0.1 - - [23/Oct/2025 23:40:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:41:46,993 - INFO - 127.0.0.1 - - [23/Oct/2025 23:41:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:42:46,992 - INFO - 127.0.0.1 - - [23/Oct/2025 23:42:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:43:46,999 - INFO - 127.0.0.1 - - [23/Oct/2025 23:43:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:44:46,992 - INFO - 127.0.0.1 - - [23/Oct/2025 23:44:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:45:46,999 - INFO - 127.0.0.1 - - [23/Oct/2025 23:45:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:46:46,993 - INFO - 127.0.0.1 - - [23/Oct/2025 23:46:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:47:46,996 - INFO - 127.0.0.1 - - [23/Oct/2025 23:47:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:48:46,988 - INFO - 127.0.0.1 - - [23/Oct/2025 23:48:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:49:46,996 - INFO - 127.0.0.1 - - [23/Oct/2025 23:49:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:50:46,996 - INFO - 127.0.0.1 - - [23/Oct/2025 23:50:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:51:46,996 - INFO - 127.0.0.1 - - [23/Oct/2025 23:51:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:52:46,999 - INFO - 127.0.0.1 - - [23/Oct/2025 23:52:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:53:46,998 - INFO - 127.0.0.1 - - [23/Oct/2025 23:53:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:54:46,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:54:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:55:46,993 - INFO - 127.0.0.1 - - [23/Oct/2025 23:55:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:56:46,992 - INFO - 127.0.0.1 - - [23/Oct/2025 23:56:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:57:46,997 - INFO - 127.0.0.1 - - [23/Oct/2025 23:57:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:58:46,996 - INFO - 127.0.0.1 - - [23/Oct/2025 23:58:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-23 23:59:46,990 - INFO - 127.0.0.1 - - [23/Oct/2025 23:59:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:00:46,999 - INFO - 127.0.0.1 - - [24/Oct/2025 00:00:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:01:46,987 - INFO - 127.0.0.1 - - [24/Oct/2025 00:01:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:02:46,985 - INFO - 127.0.0.1 - - [24/Oct/2025 00:02:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:03:46,997 - INFO - 127.0.0.1 - - [24/Oct/2025 00:03:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:04:46,989 - INFO - 127.0.0.1 - - [24/Oct/2025 00:04:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:05:47,002 - INFO - 127.0.0.1 - - [24/Oct/2025 00:05:47] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:06:46,988 - INFO - 127.0.0.1 - - [24/Oct/2025 00:06:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:07:46,987 - INFO - 127.0.0.1 - - [24/Oct/2025 00:07:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:08:46,985 - INFO - 127.0.0.1 - - [24/Oct/2025 00:08:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:09:46,996 - INFO - 127.0.0.1 - - [24/Oct/2025 00:09:46] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:10:29,596 - INFO - 127.0.0.1 - - [24/Oct/2025 00:10:29] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:10:34,983 - INFO - 127.0.0.1 - - [24/Oct/2025 00:10:34] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:10:49,998 - INFO - 127.0.0.1 - - [24/Oct/2025 00:10:49] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:11:04,877 - INFO - 127.0.0.1 - - [24/Oct/2025 00:11:04] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:11:19,989 - INFO - 127.0.0.1 - - [24/Oct/2025 00:11:19] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:11:34,993 - INFO - 127.0.0.1 - - [24/Oct/2025 00:11:34] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:11:49,989 - INFO - 127.0.0.1 - - [24/Oct/2025 00:11:49] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:12:04,993 - INFO - 127.0.0.1 - - [24/Oct/2025 00:12:04] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:12:47,001 - INFO - 127.0.0.1 - - [24/Oct/2025 00:12:47] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:13:16,384 - INFO - 127.0.0.1 - - [24/Oct/2025 00:13:16] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 00:13:19,997 - INFO - 127.0.0.1 - - [24/Oct/2025 00:13:19] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:30:33,233 - INFO - Use pytorch device_name: cpu
+2025-10-24 12:30:33,234 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-24 12:30:34,284 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-24 12:30:34,285 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-24 12:30:34,285 - INFO - Scheduler started
+2025-10-24 12:30:36,893 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.12.191:5000
+2025-10-24 12:30:36,893 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-24 12:30:36,953 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-24 12:30:47,919 - INFO - Use pytorch device_name: cpu
+2025-10-24 12:30:47,920 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-24 12:30:48,564 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-24 12:30:48,564 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-24 12:30:48,564 - INFO - Scheduler started
+2025-10-24 12:30:49,599 - WARNING -  * Debugger is active!
+2025-10-24 12:30:49,605 - INFO -  * Debugger PIN: 960-560-375
+2025-10-24 12:30:49,909 - INFO - 127.0.0.1 - - [24/Oct/2025 12:30:49] "GET / HTTP/1.1" 200 -
+2025-10-24 12:30:50,064 - INFO - 127.0.0.1 - - [24/Oct/2025 12:30:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:30:50,201 - INFO - 127.0.0.1 - - [24/Oct/2025 12:30:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-24 12:30:53,937 - INFO - 127.0.0.1 - - [24/Oct/2025 12:30:53] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-24 12:30:54,005 - INFO - 127.0.0.1 - - [24/Oct/2025 12:30:54] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-24 12:31:02,513 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:02] "GET /hot_jobs?months=1&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-24 12:31:10,060 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:10] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:31:11,909 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:11] "GET /hr HTTP/1.1" 200 -
+2025-10-24 12:31:14,355 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:14] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 12:31:14,403 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:31:30,108 - INFO - 127.0.0.1 - - [24/Oct/2025 12:31:30] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:57:23,792 - INFO - Use pytorch device_name: cpu
+2025-10-24 12:57:23,792 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-24 12:57:24,287 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-24 12:57:24,288 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-24 12:57:24,288 - INFO - Scheduler started
+2025-10-24 12:57:25,379 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.12.191:5000
+2025-10-24 12:57:25,379 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-24 12:57:25,396 - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-24 12:57:33,663 - INFO - Use pytorch device_name: cpu
+2025-10-24 12:57:33,663 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-10-24 12:57:34,702 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-10-24 12:57:34,703 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-10-24 12:57:34,703 - INFO - Scheduler started
+2025-10-24 12:57:35,783 - WARNING -  * Debugger is active!
+2025-10-24 12:57:35,789 - INFO -  * Debugger PIN: 960-560-375
+2025-10-24 12:57:54,915 - INFO - 127.0.0.1 - - [24/Oct/2025 12:57:54] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:57:58,273 - INFO - 127.0.0.1 - - [24/Oct/2025 12:57:58] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 12:57:58,320 - INFO - 127.0.0.1 - - [24/Oct/2025 12:57:58] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:57:59,687 - INFO - 127.0.0.1 - - [24/Oct/2025 12:57:59] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 12:57:59,719 - INFO - 127.0.0.1 - - [24/Oct/2025 12:57:59] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:58:08,125 - INFO - 127.0.0.1 - - [24/Oct/2025 12:58:08] "POST /upload HTTP/1.1" 200 -
+2025-10-24 12:58:14,726 - INFO - 127.0.0.1 - - [24/Oct/2025 12:58:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:58:29,925 - INFO - 127.0.0.1 - - [24/Oct/2025 12:58:29] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:58:44,917 - INFO - 127.0.0.1 - - [24/Oct/2025 12:58:44] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:58:59,907 - INFO - 127.0.0.1 - - [24/Oct/2025 12:58:59] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:59:14,921 - INFO - 127.0.0.1 - - [24/Oct/2025 12:59:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 12:59:20,257 - INFO - 127.0.0.1 - - [24/Oct/2025 12:59:20] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-24 12:59:20,346 - INFO - 127.0.0.1 - - [24/Oct/2025 12:59:20] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-24 12:59:27,623 - INFO - 127.0.0.1 - - [24/Oct/2025 12:59:27] "GET /hr HTTP/1.1" 200 -
+2025-10-24 13:00:08,690 - INFO - 127.0.0.1 - - [24/Oct/2025 13:00:08] "POST /upload_job HTTP/1.1" 200 -
+2025-10-24 13:03:27,512 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:27] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:03:27,543 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:27] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:03:33,556 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:33] "GET /hr HTTP/1.1" 200 -
+2025-10-24 13:03:35,678 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:35] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:03:35,708 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:03:50,716 - INFO - 127.0.0.1 - - [24/Oct/2025 13:03:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:04:05,724 - INFO - 127.0.0.1 - - [24/Oct/2025 13:04:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:04:20,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:04:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:04:35,714 - INFO - 127.0.0.1 - - [24/Oct/2025 13:04:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:04:50,718 - INFO - 127.0.0.1 - - [24/Oct/2025 13:04:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:05:05,723 - INFO - 127.0.0.1 - - [24/Oct/2025 13:05:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:05:20,715 - INFO - 127.0.0.1 - - [24/Oct/2025 13:05:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:05:35,712 - INFO - 127.0.0.1 - - [24/Oct/2025 13:05:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:05:50,713 - INFO - 127.0.0.1 - - [24/Oct/2025 13:05:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:06:05,719 - INFO - 127.0.0.1 - - [24/Oct/2025 13:06:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:06:20,920 - INFO - 127.0.0.1 - - [24/Oct/2025 13:06:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:06:35,720 - INFO - 127.0.0.1 - - [24/Oct/2025 13:06:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:06:50,913 - INFO - 127.0.0.1 - - [24/Oct/2025 13:06:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:07:05,919 - INFO - 127.0.0.1 - - [24/Oct/2025 13:07:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:07:14,234 - INFO - 127.0.0.1 - - [24/Oct/2025 13:07:14] "POST /upload HTTP/1.1" 200 -
+2025-10-24 13:07:20,718 - INFO - 127.0.0.1 - - [24/Oct/2025 13:07:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:07:35,717 - INFO - 127.0.0.1 - - [24/Oct/2025 13:07:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:07:50,718 - INFO - 127.0.0.1 - - [24/Oct/2025 13:07:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:08:05,723 - INFO - 127.0.0.1 - - [24/Oct/2025 13:08:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:08:20,723 - INFO - 127.0.0.1 - - [24/Oct/2025 13:08:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:08:35,715 - INFO - 127.0.0.1 - - [24/Oct/2025 13:08:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:08:50,716 - INFO - 127.0.0.1 - - [24/Oct/2025 13:08:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:09:05,718 - INFO - 127.0.0.1 - - [24/Oct/2025 13:09:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:09:20,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:09:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:09:35,724 - INFO - 127.0.0.1 - - [24/Oct/2025 13:09:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:09:50,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:09:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:10:05,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:10:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:10:20,729 - INFO - 127.0.0.1 - - [24/Oct/2025 13:10:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:10:35,723 - INFO - 127.0.0.1 - - [24/Oct/2025 13:10:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:10:50,718 - INFO - 127.0.0.1 - - [24/Oct/2025 13:10:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:11:05,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:11:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:11:20,722 - INFO - 127.0.0.1 - - [24/Oct/2025 13:11:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:11:35,721 - INFO - 127.0.0.1 - - [24/Oct/2025 13:11:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:11:50,723 - INFO - 127.0.0.1 - - [24/Oct/2025 13:11:50] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:12:05,725 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:05] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:12:20,727 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:20] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:12:35,712 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:35] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:12:42,574 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:42] "POST /upload HTTP/1.1" 200 -
+2025-10-24 13:12:44,640 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:44] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:12:44,687 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:44] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:12:59,916 - INFO - 127.0.0.1 - - [24/Oct/2025 13:12:59] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:13:10,768 - INFO - 127.0.0.1 - - [24/Oct/2025 13:13:10] "POST /upload HTTP/1.1" 200 -
+2025-10-24 13:13:14,688 - INFO - 127.0.0.1 - - [24/Oct/2025 13:13:14] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:13:29,691 - INFO - 127.0.0.1 - - [24/Oct/2025 13:13:29] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:13:41,851 - INFO - 127.0.0.1 - - [24/Oct/2025 13:13:41] "GET /hr HTTP/1.1" 200 -
+2025-10-24 13:13:51,263 - INFO - 127.0.0.1 - - [24/Oct/2025 13:13:51] "POST /upload_job HTTP/1.1" 200 -
+2025-10-24 13:14:18,956 - INFO - 127.0.0.1 - - [24/Oct/2025 13:14:18] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:14:18,992 - INFO - 127.0.0.1 - - [24/Oct/2025 13:14:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:14:19,632 - INFO - 127.0.0.1 - - [24/Oct/2025 13:14:19] "GET /hr_hot_jobs HTTP/1.1" 200 -
+2025-10-24 13:14:19,710 - INFO - 127.0.0.1 - - [24/Oct/2025 13:14:19] "GET /hot_jobs?months=3&company=&top_n=10 HTTP/1.1" 200 -
+2025-10-24 13:17:47,492 - INFO - 127.0.0.1 - - [24/Oct/2025 13:17:47] "POST /upload HTTP/1.1" 200 -
+2025-10-24 13:17:48,274 - INFO - 127.0.0.1 - - [24/Oct/2025 13:17:48] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:18:03,271 - INFO - 127.0.0.1 - - [24/Oct/2025 13:18:03] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:18:18,913 - INFO - 127.0.0.1 - - [24/Oct/2025 13:18:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:18:33,912 - INFO - 127.0.0.1 - - [24/Oct/2025 13:18:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:18:48,909 - INFO - 127.0.0.1 - - [24/Oct/2025 13:18:48] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:19:03,918 - INFO - 127.0.0.1 - - [24/Oct/2025 13:19:03] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:19:18,914 - INFO - 127.0.0.1 - - [24/Oct/2025 13:19:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:19:33,925 - INFO - 127.0.0.1 - - [24/Oct/2025 13:19:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:19:54,924 - INFO - 127.0.0.1 - - [24/Oct/2025 13:19:54] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:20:07,927 - INFO - 127.0.0.1 - - [24/Oct/2025 13:20:07] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:20:18,273 - INFO - 127.0.0.1 - - [24/Oct/2025 13:20:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:20:33,921 - INFO - 127.0.0.1 - - [24/Oct/2025 13:20:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:20:48,920 - INFO - 127.0.0.1 - - [24/Oct/2025 13:20:48] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:21:03,911 - INFO - 127.0.0.1 - - [24/Oct/2025 13:21:03] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:21:18,920 - INFO - 127.0.0.1 - - [24/Oct/2025 13:21:18] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:21:54,911 - INFO - 127.0.0.1 - - [24/Oct/2025 13:21:54] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:22:54,918 - INFO - 127.0.0.1 - - [24/Oct/2025 13:22:54] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:23:54,913 - INFO - 127.0.0.1 - - [24/Oct/2025 13:23:54] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:24:22,755 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:22] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:24:33,520 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:33] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:24:34,419 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:34] "GET /hr HTTP/1.1" 200 -
+2025-10-24 13:24:34,466 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:34] "POST /upload HTTP/1.1" 200 -
+2025-10-24 13:24:58,522 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:58] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:24:58,574 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:58] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:24:59,614 - INFO - 127.0.0.1 - - [24/Oct/2025 13:24:59] "GET /hr HTTP/1.1" 200 -
+2025-10-24 13:25:00,305 - INFO - 127.0.0.1 - - [24/Oct/2025 13:25:00] "GET /candidate HTTP/1.1" 200 -
+2025-10-24 13:25:00,340 - INFO - 127.0.0.1 - - [24/Oct/2025 13:25:00] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:25:15,911 - INFO - 127.0.0.1 - - [24/Oct/2025 13:25:15] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:25:30,914 - INFO - 127.0.0.1 - - [24/Oct/2025 13:25:30] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:25:45,922 - INFO - 127.0.0.1 - - [24/Oct/2025 13:25:45] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:26:00,923 - INFO - 127.0.0.1 - - [24/Oct/2025 13:26:00] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
+2025-10-24 13:26:15,921 - INFO - 127.0.0.1 - - [24/Oct/2025 13:26:15] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
