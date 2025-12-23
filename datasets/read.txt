@@ -1,0 +1,3 @@
+nếu thiếu folder job_dataset thì chạy lại file download_kaggle.py
+rồi chạy lại từ job (preprocess -> split -> stats)
+phần resume tương tự
