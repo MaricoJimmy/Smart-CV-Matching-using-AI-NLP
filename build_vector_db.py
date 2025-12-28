@@ -43,7 +43,7 @@ job_df = pd.read_csv(job_small_path)
 # =============================
 # TEXT NORMALIZATION
 # =============================
-print("\n[INFO] Normalizing text columns...")
+print("\n Normalizing text columns...")
 
 resume_df["resume_file"] = resume_df["resume_text"].fillna("").astype(str)
 job_df["job_file"] = job_df["job_text"].fillna("").astype(str)
