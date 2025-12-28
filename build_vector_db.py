@@ -9,13 +9,13 @@ from gensim.models import Word2Vec
 
 
 # =============================
-# PATHS
+# PATHS 
 # =============================
-resume_full_path = "datasets/resume_dataset/resume/resume.csv"
-job_full_path = "datasets/job_dataset/job_descriptions.csv"
+resume_full_path = "datasets/processed/clean_resumes.csv"
+job_full_path    = "datasets/processed/clean_jobs.csv"
 
-resume_small_path = "datasets/resume_dataset/resume_small.csv"
-job_small_path = "datasets/job_dataset/job_small.csv"
+resume_small_path = "datasets/processed/resume_small.csv"
+job_small_path    = "datasets/processed/job_small.csv"
 
 os.makedirs("vector_db", exist_ok=True)
 
@@ -23,7 +23,7 @@ os.makedirs("vector_db", exist_ok=True)
 # =============================
 # LOAD DATA
 # =============================
-def create_small_dataset(full_path, small_path, n=100):
+def create_small_dataset(full_path, small_path, n=200):
     if not os.path.exists(small_path):
         df = pd.read_csv(full_path)
         df_small = df.sample(n=min(n, len(df)), random_state=42)
@@ -43,13 +43,16 @@ job_df = pd.read_csv(job_small_path)
 # =============================
 # TEXT NORMALIZATION
 # =============================
-resume_df["resume_file"] = resume_df["Resume_str"].fillna("").astype(str)
-job_df["job_file"] = (
-    job_df["Job Description"].fillna("") + " " + job_df["Job Title"].fillna("")
-).astype(str)
+print("\n[INFO] Normalizing text columns...")
+
+resume_df["resume_file"] = resume_df["resume_text"].fillna("").astype(str)
+job_df["job_file"] = job_df["job_text"].fillna("").astype(str)
 
 resume_texts = resume_df["resume_file"].tolist()
 job_texts = job_df["job_file"].tolist()
+
+documents = resume_texts + job_texts
+print(f"Resumes: {len(resume_texts)}, Jobs: {len(job_texts)}")
 
 
 # =============================
@@ -63,7 +66,6 @@ tfidf = TfidfVectorizer(
     ngram_range=(1, 2)
 )
 
-documents = resume_texts + job_texts
 tfidf_matrix = tfidf.fit_transform(documents).toarray()
 
 np.save("vector_db/tfidf_vectors.npy", tfidf_matrix)
@@ -91,7 +93,6 @@ def doc_vector(words):
         return np.zeros(300)
     return np.mean(w2v_model.wv[words], axis=0)
 
-
 word2vec_vectors = np.array([doc_vector(doc) for doc in tokens])
 
 np.save("vector_db/word2vec_vectors.npy", word2vec_vectors)
@@ -103,7 +104,7 @@ print("✅ Saved: vector_db/word2vec_vectors.npy")
 # =============================
 print("\n[INFO] Generating SBERT embeddings & FAISS index...")
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
 resume_embeddings = model.encode(resume_texts, show_progress_bar=True)
 job_embeddings = model.encode(job_texts, show_progress_bar=True)
