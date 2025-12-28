@@ -30,7 +30,7 @@ def create_small_dataset(full_path, small_path, n=200):
         df_small.to_csv(small_path, index=False)
         print(f"✅ Created dataset: {small_path}")
     else:
-        print(f"ℹ️ Small dataset exists: {small_path}")
+        print(f" Small dataset exists: {small_path}")
 
 
 create_small_dataset(resume_full_path, resume_small_path)
@@ -58,7 +58,7 @@ print(f"Resumes: {len(resume_texts)}, Jobs: {len(job_texts)}")
 # =============================
 # 1️⃣ TF-IDF
 # =============================
-print("\n[INFO] Building TF-IDF vectors...")
+print("\n Building TF-IDF vectors...")
 
 tfidf = TfidfVectorizer(
     max_features=5000,
@@ -75,7 +75,7 @@ print("✅ Saved: vector_db/tfidf_vectors.npy")
 # =============================
 # 2️⃣ WORD2VEC
 # =============================
-print("\n[INFO] Training Word2Vec...")
+print("\n Training Word2Vec...")
 
 tokens = [doc.split() for doc in documents]
 
@@ -100,9 +100,9 @@ print("✅ Saved: vector_db/word2vec_vectors.npy")
 
 
 # =============================
-# 3️⃣ SENTENCE-BERT + FAISS
+# SENTENCE-BERT + FAISS
 # =============================
-print("\n[INFO] Generating SBERT embeddings & FAISS index...")
+print("\n Generating SBERT embeddings & FAISS index...")
 
 model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
@@ -128,5 +128,5 @@ job_df.to_csv("vector_db/job_mapping.csv", index=False)
 
 np.save("vector_db/sbert_vectors.npy", np.vstack((resume_embeddings, job_embeddings)))
 
-print("\n🎯 DONE!")
+print("\n DONE")
 print("TF-IDF + Word2Vec + SBERT + FAISS generated successfully.")
