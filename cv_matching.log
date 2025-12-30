@@ -3521,3 +3521,361 @@ TypeError: Object of type float32 is not JSON serializable
 2025-12-31 01:13:03,543 - WARNING - Cannot set gray stroke color because /'P30' is an invalid float value
 2025-12-31 01:13:03,543 - WARNING - Cannot set gray non-stroke color because /'P30' is an invalid float value
 2025-12-31 01:13:03,715 - INFO - 127.0.0.1 - - [31/Dec/2025 01:13:03] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:18:06,658 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:18:06,659 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:18:10,697 - INFO - Save model to models/ranking_model
+2025-12-31 01:18:10,941 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:18:10,942 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:18:10,942 - INFO - Scheduler started
+2025-12-31 01:18:10,968 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:18:10,969 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:18:10,972 - INFO -  * Restarting with stat
+2025-12-31 01:18:21,031 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:18:21,031 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:18:25,610 - INFO - Save model to models/ranking_model
+2025-12-31 01:18:25,920 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:18:25,920 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:18:25,920 - INFO - Scheduler started
+2025-12-31 01:18:25,939 - WARNING -  * Debugger is active!
+2025-12-31 01:18:25,947 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:19:05,446 - WARNING - Cannot set gray stroke color because /'P10' is an invalid float value
+2025-12-31 01:19:05,446 - WARNING - Cannot set gray non-stroke color because /'P10' is an invalid float value
+2025-12-31 01:19:06,079 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:19:06,081 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:19:06,083 - WARNING - Cannot set gray stroke color because /'P24' is an invalid float value
+2025-12-31 01:19:06,083 - WARNING - Cannot set gray non-stroke color because /'P24' is an invalid float value
+2025-12-31 01:19:06,494 - INFO - 127.0.0.1 - - [31/Dec/2025 01:19:06] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:23:57,345 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:23:57,345 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:23:57,862 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:23:57,863 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:24:10,795 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:10] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:10,940 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:10] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:11,827 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-31 01:24:11,841 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-31 01:24:13,102 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:13] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:13,604 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:13] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:14,503 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:14] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:14,687 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:14] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:15,369 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:15] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:15,559 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:15] "GET / HTTP/1.1" 200 -
+2025-12-31 01:24:33,106 - INFO - Uploaded CV: CV2.pdf, NER: {'name': 'Hi\u1ebfu \u0110ào Minh', 'email': 'thptchl020@gmail.com', 'phone': '0123456789', 'skills': {}, 'all_names': ['Hi\u1ebfu \u0110ào Minh', 'Hi\u1ebfu \u0110ào Minh Nhân', 'Nam S\u1ed1 \u0110i\u1ec7n', 'Facebook Zalo Email Marketing'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456789']}
+2025-12-31 01:24:33,217 - INFO - Similarity raw: [0.15320000052452087, 0.14990000426769257, 0.13860000669956207, 0.13500000536441803, 0.12380000203847885, 0.11640000343322754, 0.1143999993801117, 0.1111999973654747, 0.10689999908208847]
+2025-12-31 01:24:33,218 - INFO - Top matches for CV2.pdf: ['Sales Manager', 'Account Manager', 'Marketing Manager', 'UX Researcher', 'Social Media Coordinator']
+2025-12-31 01:24:33,219 - INFO - 127.0.0.1 - - [31/Dec/2025 01:24:33] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:26:56,032 - INFO - 127.0.0.1 - - [31/Dec/2025 01:26:56] "GET / HTTP/1.1" 200 -
+2025-12-31 01:27:32,602 - INFO - 127.0.0.1 - - [31/Dec/2025 01:27:32] "GET / HTTP/1.1" 200 -
+2025-12-31 01:27:38,248 - INFO - Uploaded CV: CV5.pdf, NER: {'name': 'Ch \u1ee8ng Ch \u1ec8', 'email': 'thptchl020@gmail.com', 'phone': '0123456678', 'skills': {}, 'all_names': ['Ch \u1ee8ng Ch \u1ec8', 'Facebook Zalo Email Marketing'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456678']}
+2025-12-31 01:27:38,378 - INFO - Similarity raw: [0.16760000586509705, 0.14990000426769257, 0.1396999955177307, 0.13519999384880066, 0.13369999825954437, 0.12330000102519989, 0.11840000003576279, 0.11379999667406082]
+2025-12-31 01:27:38,379 - INFO - Top matches for CV5.pdf: ['Social Media Coordinator', 'Sales Manager', 'UX Researcher', 'Account Manager', 'Marketing Manager']
+2025-12-31 01:27:38,379 - INFO - 127.0.0.1 - - [31/Dec/2025 01:27:38] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:27:55,651 - INFO - 127.0.0.1 - - [31/Dec/2025 01:27:55] "GET /job_detail/29 HTTP/1.1" 200 -
+2025-12-31 01:28:29,041 - INFO - 127.0.0.1 - - [31/Dec/2025 01:28:29] "GET /job_detail/29 HTTP/1.1" 200 -
+2025-12-31 01:37:53,102 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:37:53,102 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:37:53,590 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:37:53,590 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:37:53,592 - INFO -  * Restarting with stat
+2025-12-31 01:37:59,629 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:37:59,629 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:38:00,079 - WARNING -  * Debugger is active!
+2025-12-31 01:38:00,083 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:38:09,188 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:09] "GET / HTTP/1.1" 200 -
+2025-12-31 01:38:14,996 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:14] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:38:16,301 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:38:16,566 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:38:16,741 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:38:16,907 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:38:31,351 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:31] "GET / HTTP/1.1" 200 -
+2025-12-31 01:38:39,044 - INFO - 127.0.0.1 - - [31/Dec/2025 01:38:39] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:40:52,368 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-12-31 01:40:53,066 - INFO -  * Restarting with stat
+2025-12-31 01:41:11,920 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:41:11,920 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:41:12,402 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:41:12,402 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:41:12,403 - INFO -  * Restarting with stat
+2025-12-31 01:41:19,925 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:41:19,925 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:41:20,463 - WARNING -  * Debugger is active!
+2025-12-31 01:41:20,473 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:41:24,629 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:24] "GET / HTTP/1.1" 200 -
+2025-12-31 01:41:29,300 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:29] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:30,205 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:30] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:30,533 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:30] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:30,702 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:30] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:30,883 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:30] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:31,057 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:31] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:31,220 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:31] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:41:31,397 - INFO - 127.0.0.1 - - [31/Dec/2025 01:41:31] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:45:35,220 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:45:35,220 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-31 01:45:39,528 - INFO - Save model to models/ranking_model
+2025-12-31 01:45:39,705 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:45:39,705 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:45:39,707 - INFO -  * Restarting with stat
+2025-12-31 01:45:46,175 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:45:46,175 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-31 01:45:50,253 - INFO - Save model to models/ranking_model
+2025-12-31 01:45:50,645 - WARNING -  * Debugger is active!
+2025-12-31 01:45:50,657 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:45:51,135 - INFO - 127.0.0.1 - - [31/Dec/2025 01:45:51] "GET / HTTP/1.1" 200 -
+2025-12-31 01:45:51,328 - INFO - 127.0.0.1 - - [31/Dec/2025 01:45:51] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-31 01:45:58,940 - INFO - 127.0.0.1 - - [31/Dec/2025 01:45:58] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:45:59,859 - INFO - 127.0.0.1 - - [31/Dec/2025 01:45:59] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:00,058 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:00] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:00,375 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:00] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:09,929 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:09] "GET / HTTP/1.1" 200 -
+2025-12-31 01:46:14,889 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:14] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:15,837 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:15] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:16,026 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:46:16,191 - INFO - 127.0.0.1 - - [31/Dec/2025 01:46:16] "[33mPOST /upload HTTP/1.1[0m" 404 -
+2025-12-31 01:47:20,640 - INFO -  * Detected change in 'E:\\project\\app_with_ranking.py', reloading
+2025-12-31 01:47:21,350 - INFO -  * Restarting with stat
+2025-12-31 01:47:40,819 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:47:40,819 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:47:41,821 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:47:41,821 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:47:44,168 - INFO - 127.0.0.1 - - [31/Dec/2025 01:47:44] "GET / HTTP/1.1" 200 -
+2025-12-31 01:47:56,473 - INFO - Uploaded CV: CV3.pdf, NER: {'name': 'Ch\u0103m Sóc Khách', 'email': 'thptchl020@gmail.com', 'phone': '0123456456', 'skills': {}, 'all_names': ['Ch\u0103m Sóc Khách', 'Ch\u0103m Sóc Khách Ch\u0103m Sóc', 'Khách Hàng V\u1edbi', 'Investment Development Co', 'Toàn Nguyên', 'Ti\u1ebfng Anh', 'Leader T\u1ed5'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456456', '022020-122022', '02466805588']}
+2025-12-31 01:47:56,571 - INFO - Similarity raw: [0.11479999870061874, 0.10379999876022339, 0.09520000219345093, 0.093299999833107, 0.08910000324249268, 0.08290000259876251, 0.0771000012755394, 0.07649999856948853]
+2025-12-31 01:47:56,572 - INFO - Top matches for CV3.pdf: ['Architectural Designer', 'Occupational Therapist', 'IT Support Specialist', 'Family Lawyer', 'UX Researcher']
+2025-12-31 01:47:56,573 - INFO - 127.0.0.1 - - [31/Dec/2025 01:47:56] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:47:59,263 - INFO - 127.0.0.1 - - [31/Dec/2025 01:47:59] "GET /job_detail/1 HTTP/1.1" 200 -
+2025-12-31 01:48:05,043 - INFO - 127.0.0.1 - - [31/Dec/2025 01:48:05] "GET /job_detail/24 HTTP/1.1" 200 -
+2025-12-31 01:49:22,518 - INFO - Uploaded CV: CV3.pdf, NER: {'name': 'Ch\u0103m Sóc Khách', 'email': 'thptchl020@gmail.com', 'phone': '0123456456', 'skills': {}, 'all_names': ['Ch\u0103m Sóc Khách', 'Ch\u0103m Sóc Khách Ch\u0103m Sóc', 'Khách Hàng V\u1edbi', 'Investment Development Co', 'Toàn Nguyên', 'Ti\u1ebfng Anh', 'Leader T\u1ed5'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456456', '022020-122022', '02466805588']}
+2025-12-31 01:49:22,519 - INFO - Similarity raw: [0.11479999870061874, 0.10379999876022339, 0.09520000219345093, 0.093299999833107, 0.08910000324249268, 0.08290000259876251, 0.0771000012755394, 0.07649999856948853]
+2025-12-31 01:49:22,519 - INFO - Top matches for CV3.pdf: ['Architectural Designer', 'Occupational Therapist', 'IT Support Specialist', 'Family Lawyer', 'UX Researcher']
+2025-12-31 01:49:22,520 - INFO - 127.0.0.1 - - [31/Dec/2025 01:49:22] "POST /upload HTTP/1.1" 200 -
+2025-12-31 01:49:25,724 - INFO - 127.0.0.1 - - [31/Dec/2025 01:49:25] "GET /job_detail/1 HTTP/1.1" 200 -
+2025-12-31 01:51:07,745 - INFO - 127.0.0.1 - - [31/Dec/2025 01:51:07] "GET /job_detail/1 HTTP/1.1" 200 -
+2025-12-31 01:51:24,359 - INFO - 127.0.0.1 - - [31/Dec/2025 01:51:24] "GET /job_detail/68 HTTP/1.1" 200 -
+2025-12-31 01:56:34,531 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:56:34,531 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:59:57,822 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:59:57,823 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 01:59:58,328 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:59:58,328 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:00:30,448 - INFO - 127.0.0.1 - - [31/Dec/2025 02:00:30] "GET / HTTP/1.1" 200 -
+2025-12-31 02:00:35,780 - INFO - 127.0.0.1 - - [31/Dec/2025 02:00:35] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:00:42,218 - INFO - 127.0.0.1 - - [31/Dec/2025 02:00:42] "[33mGET /job_detail/undefined HTTP/1.1[0m" 404 -
+2025-12-31 02:00:47,103 - INFO - 127.0.0.1 - - [31/Dec/2025 02:00:47] "[33mGET /job_detail/undefined HTTP/1.1[0m" 404 -
+2025-12-31 02:04:07,901 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:04:07,901 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 02:04:12,264 - INFO - Save model to models/ranking_model
+2025-12-31 02:04:12,567 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:04:12,568 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 02:04:12,568 - INFO - Scheduler started
+2025-12-31 02:04:12,600 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 02:04:12,601 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:04:12,604 - INFO -  * Restarting with stat
+2025-12-31 02:04:23,767 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:04:23,768 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 02:04:29,012 - INFO - Save model to models/ranking_model
+2025-12-31 02:04:29,323 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:04:29,324 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 02:04:29,324 - INFO - Scheduler started
+2025-12-31 02:04:29,345 - WARNING -  * Debugger is active!
+2025-12-31 02:04:29,351 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 02:04:29,680 - INFO - 127.0.0.1 - - [31/Dec/2025 02:04:29] "GET / HTTP/1.1" 200 -
+2025-12-31 02:04:41,552 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,553 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,554 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,556 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,557 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,558 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,562 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,564 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,566 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,568 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,569 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,571 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,572 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,574 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,575 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,576 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,577 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,578 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,581 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,583 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,585 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,587 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,588 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:41,589 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:42,517 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:42,522 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:42,525 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:42,528 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:42,730 - INFO - 127.0.0.1 - - [31/Dec/2025 02:04:42] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:04:48,581 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,582 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,583 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,585 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,589 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,594 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,596 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,597 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,600 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,601 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,603 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,605 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,605 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:48,607 - WARNING - Cannot set gray stroke color because /'P10' is an invalid float value
+2025-12-31 02:04:48,607 - WARNING - Cannot set gray non-stroke color because /'P10' is an invalid float value
+2025-12-31 02:04:49,159 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:49,161 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:49,163 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:49,166 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:04:49,169 - WARNING - Cannot set gray stroke color because /'P31' is an invalid float value
+2025-12-31 02:04:49,169 - WARNING - Cannot set gray non-stroke color because /'P31' is an invalid float value
+2025-12-31 02:04:49,268 - INFO - 127.0.0.1 - - [31/Dec/2025 02:04:49] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:05:04,172 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,173 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,177 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,181 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,182 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,184 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,189 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,193 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,195 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,197 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,200 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,204 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,206 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,209 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,210 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,212 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,213 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,214 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,217 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,219 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,222 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,224 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,225 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,226 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,898 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,900 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,901 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:04,902 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:05:05,082 - INFO - 127.0.0.1 - - [31/Dec/2025 02:05:05] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:05:35,677 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:05:35,677 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 02:05:36,207 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 02:05:36,207 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:05:41,011 - INFO - 127.0.0.1 - - [31/Dec/2025 02:05:41] "GET / HTTP/1.1" 200 -
+2025-12-31 02:05:55,653 - INFO - Uploaded CV: nguyen-hoang-minh.pdf, NER: {'name': 'Nguy\u1ec5n Hoàng Minh An', 'email': 'tudo9256@gmail.com', 'phone': '0123456789', 'skills': {'java': {'level': 'Beginner', 'years': None}, 'sql': {'level': 'Beginner', 'years': None}, 'spring': {'level': 'Beginner', 'years': None}, 'spring boot': {'level': 'Beginner', 'years': None}, 'docker': {'level': 'Beginner', 'years': None}, 'html': {'level': 'Beginner', 'years': None}, 'css': {'level': 'Beginner', 'years': None}, 'javascript': {'level': 'Beginner', 'years': None}, 'jquery': {'level': 'Beginner', 'years': None}, 'github': {'level': 'Beginner', 'years': None}, 'jenkins': {'level': 'Beginner', 'years': None}, 'angular': {'level': 'Beginner', 'years': None}, 'agile': {'level': 'Beginner', 'years': None}, 'scrum': {'level': 'Beginner', 'years': None}, 'postgresql': {'level': 'Beginner', 'years': None}}, 'all_names': ['Nguy\u1ec5n Hoàng Minh An', 'Ngh\u0129a \u0110ô', 'Middle Java Developer', 'Junior Java Developer', 'Senior Java Developer', 'Java Máy \u1ea2o', 'Java Virtual Machine Spring', 'Java Core Collections Framework Multithreading', 'Memory Management', 'Spring Framework', 'Spring Boot Spring', 'Spring Data', 'Th\u1ef1c T\u1eadp Sinh', 'Nh\u1eefng \u0110i\u1ec1', 'Unit Test', 'Java Spring', 'Mysql Oracle', 'Agile Scrum', 'Backend Máy'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['0123456789', '012020-062020', '062020-102022', '082016-062020']}
+2025-12-31 02:05:55,654 - INFO - Similarity raw: [0.2985999882221222, 0.1923999935388565, 0.188400000333786, 0.18770000338554382, 0.16279999911785126, 0.15379999577999115, 0.15109999477863312, 0.14659999310970306, 0.14419999718666077]
+2025-12-31 02:05:55,654 - INFO - Top matches for nguyen-hoang-minh.pdf: ['Java Developer', 'Account Manager', 'Marketing Manager', 'UX Researcher', 'Software Engineer']
+2025-12-31 02:05:55,655 - INFO - 127.0.0.1 - - [31/Dec/2025 02:05:55] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:07:50,922 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:07:50,923 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 02:07:51,567 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 02:07:51,567 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:07:52,560 - INFO - 127.0.0.1 - - [31/Dec/2025 02:07:52] "GET / HTTP/1.1" 200 -
+2025-12-31 02:08:00,344 - INFO - Uploaded CV: CVthuctap.pdf, NER: {'name': 'K\u1ef9 N \u0102ng', 'email': 'tudo9256@gmail.com', 'phone': '032004036220', 'skills': {'python': {'level': 'Expert', 'years': None}, 'java': {'level': 'Expert', 'years': None}, 'html': {'level': 'Expert', 'years': None}, 'css': {'level': 'Expert', 'years': None}, 'machine learning': {'level': 'Expert', 'years': None}, 'deep learning': {'level': 'Expert', 'years': None}}, 'all_names': ['K\u1ef9 N \u0102ng', 'Qu\u1eadn C\u1ea7u Gi\u1ea5', 'Hà N\u1ed9i\u0111\u1ed7', 'Machine Learning', 'Deep Learning', '\u0110\u1ec3 \u0110óng', '\u0110\u1ec1 \u0110\u1ed9c', 'Chuy Ên', 'D\u1ef1 Án', 'K\u1ebft Qu\u1ea3 Do'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['032004036220']}
+2025-12-31 02:08:00,344 - INFO - Similarity raw: [0.1274999976158142, 0.12460000067949295, 0.11389999836683273, 0.10379999876022339, 0.10209999978542328, 0.10050000250339508, 0.09709999710321426, 0.09390000253915787, 0.09300000220537186]
+2025-12-31 02:08:00,345 - INFO - Top matches for CVthuctap.pdf: ['Architectural Designer', 'Marketing Manager', 'Account Manager', 'Systems Engineer', 'HR Coordinator']
+2025-12-31 02:08:00,346 - INFO - 127.0.0.1 - - [31/Dec/2025 02:08:00] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:08:03,994 - INFO - 127.0.0.1 - - [31/Dec/2025 02:08:03] "GET /job_detail/1 HTTP/1.1" 200 -
+2025-12-31 02:13:56,398 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:13:56,398 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 02:13:56,877 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 02:13:56,877 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:14:06,154 - INFO - 127.0.0.1 - - [31/Dec/2025 02:14:06] "GET / HTTP/1.1" 200 -
+2025-12-31 02:14:12,172 - INFO - Uploaded CV: CV3.pdf, NER: {'name': 'Ch\u0103m Sóc Khách', 'email': 'thptchl020@gmail.com', 'phone': '0123456456', 'skills': {}, 'all_names': ['Ch\u0103m Sóc Khách', 'Ch\u0103m Sóc Khách Ch\u0103m Sóc', 'Khách Hàng V\u1edbi', 'Investment Development Co', 'Toàn Nguyên', 'Ti\u1ebfng Anh', 'Leader T\u1ed5'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456456', '022020-122022', '02466805588']}
+2025-12-31 02:14:12,174 - INFO - 127.0.0.1 - - [31/Dec/2025 02:14:12] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:14:14,853 - INFO - Uploaded CV: CV3.pdf, NER: {'name': 'Ch\u0103m Sóc Khách', 'email': 'thptchl020@gmail.com', 'phone': '0123456456', 'skills': {}, 'all_names': ['Ch\u0103m Sóc Khách', 'Ch\u0103m Sóc Khách Ch\u0103m Sóc', 'Khách Hàng V\u1edbi', 'Investment Development Co', 'Toàn Nguyên', 'Ti\u1ebfng Anh', 'Leader T\u1ed5'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456456', '022020-122022', '02466805588']}
+2025-12-31 02:14:14,855 - INFO - 127.0.0.1 - - [31/Dec/2025 02:14:14] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:14:19,226 - INFO - 127.0.0.1 - - [31/Dec/2025 02:14:19] "GET / HTTP/1.1" 200 -
+2025-12-31 02:15:22,285 - INFO - 127.0.0.1 - - [31/Dec/2025 02:15:22] "GET / HTTP/1.1" 200 -
+2025-12-31 02:15:28,503 - INFO - Uploaded CV: CV3.pdf, NER: {'name': 'Ch\u0103m Sóc Khách', 'email': 'thptchl020@gmail.com', 'phone': '0123456456', 'skills': {}, 'all_names': ['Ch\u0103m Sóc Khách', 'Ch\u0103m Sóc Khách Ch\u0103m Sóc', 'Khách Hàng V\u1edbi', 'Investment Development Co', 'Toàn Nguyên', 'Ti\u1ebfng Anh', 'Leader T\u1ed5'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456456', '022020-122022', '02466805588']}
+2025-12-31 02:15:28,504 - INFO - 127.0.0.1 - - [31/Dec/2025 02:15:28] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:15:33,012 - INFO - 127.0.0.1 - - [31/Dec/2025 02:15:33] "GET /job_detail/8 HTTP/1.1" 200 -
+2025-12-31 02:15:48,846 - INFO - Uploaded CV: CV2.pdf, NER: {'name': 'Hi\u1ebfu \u0110ào Minh', 'email': 'thptchl020@gmail.com', 'phone': '0123456789', 'skills': {}, 'all_names': ['Hi\u1ebfu \u0110ào Minh', 'Hi\u1ebfu \u0110ào Minh Nhân', 'Nam S\u1ed1 \u0110i\u1ec7n', 'Facebook Zalo Email Marketing'], 'all_emails': ['thptchl020@gmail.com'], 'all_phones': ['0123456789']}
+2025-12-31 02:15:48,847 - INFO - 127.0.0.1 - - [31/Dec/2025 02:15:48] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:16:05,579 - INFO - Uploaded CV: CVthuctap.pdf, NER: {'name': 'K\u1ef9 N \u0102ng', 'email': 'tudo9256@gmail.com', 'phone': '032004036220', 'skills': {'python': {'level': 'Expert', 'years': None}, 'java': {'level': 'Expert', 'years': None}, 'html': {'level': 'Expert', 'years': None}, 'css': {'level': 'Expert', 'years': None}, 'machine learning': {'level': 'Expert', 'years': None}, 'deep learning': {'level': 'Expert', 'years': None}}, 'all_names': ['K\u1ef9 N \u0102ng', 'Qu\u1eadn C\u1ea7u Gi\u1ea5', 'Hà N\u1ed9i\u0111\u1ed7', 'Machine Learning', 'Deep Learning', '\u0110\u1ec3 \u0110óng', '\u0110\u1ec1 \u0110\u1ed9c', 'Chuy Ên', 'D\u1ef1 Án', 'K\u1ebft Qu\u1ea3 Do'], 'all_emails': ['tudo9256@gmail.com'], 'all_phones': ['032004036220']}
+2025-12-31 02:16:05,581 - INFO - 127.0.0.1 - - [31/Dec/2025 02:16:05] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:16:42,003 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:16:42,003 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 02:16:46,040 - INFO - Save model to models/ranking_model
+2025-12-31 02:16:46,306 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:16:46,307 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 02:16:46,307 - INFO - Scheduler started
+2025-12-31 02:16:46,334 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 02:16:46,334 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 02:16:46,337 - INFO -  * Restarting with stat
+2025-12-31 02:16:56,706 - INFO - Use pytorch device_name: cpu
+2025-12-31 02:16:56,706 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 02:17:01,273 - INFO - Save model to models/ranking_model
+2025-12-31 02:17:01,434 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:17:01,435 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 02:17:01,435 - INFO - Scheduler started
+2025-12-31 02:17:01,444 - WARNING -  * Debugger is active!
+2025-12-31 02:17:01,448 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 02:17:01,712 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:01] "[33mGET /job_detail/8 HTTP/1.1[0m" 404 -
+2025-12-31 02:17:01,720 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:01] "GET / HTTP/1.1" 200 -
+2025-12-31 02:17:15,072 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,074 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,076 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,078 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,082 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,086 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,088 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,089 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,092 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,094 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,097 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,099 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,100 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,104 - WARNING - Cannot set gray stroke color because /'P10' is an invalid float value
+2025-12-31 02:17:15,104 - WARNING - Cannot set gray non-stroke color because /'P10' is an invalid float value
+2025-12-31 02:17:15,684 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,686 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,689 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,692 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:15,697 - WARNING - Cannot set gray stroke color because /'P31' is an invalid float value
+2025-12-31 02:17:15,699 - WARNING - Cannot set gray non-stroke color because /'P31' is an invalid float value
+2025-12-31 02:17:15,869 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:15] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:17:20,637 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,638 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,639 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,642 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,643 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,645 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,650 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,653 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,656 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,658 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,660 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,663 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,665 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,668 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,670 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,671 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,673 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,675 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,678 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,680 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,684 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,686 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,688 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:20,689 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:21,401 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:21,404 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:21,408 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:21,410 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 02:17:21,600 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:21] "POST /upload HTTP/1.1" 200 -
+2025-12-31 02:17:39,402 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:39] "GET / HTTP/1.1" 200 -
+2025-12-31 02:17:40,094 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:40] "GET / HTTP/1.1" 200 -
