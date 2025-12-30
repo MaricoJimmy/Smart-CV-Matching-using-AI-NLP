@@ -2,3 +2,10 @@ venv/
 datasets/job_dataset/job_descriptions.csv
 datasets/resume_dataset/Resume/Resume.csv
 models/ranking_model/model.safetensors
+models/
+vector_db/
+uploads/
+*.log
+*.pkl
+*.npy
+*.index

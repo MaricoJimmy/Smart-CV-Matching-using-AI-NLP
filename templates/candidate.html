@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ title }}</title>
+    <title>Smart CV Analyzer</title>
 
     <!-- Bootstrap & Chart.js -->
     <link
@@ -34,7 +34,6 @@
         box-shadow: 0 4px 10px rgba(230, 0, 18, 0.1);
         margin-bottom: 1rem;
       }
-      h2,
       h5 {
         color: #e60012;
         font-weight: 700;
@@ -55,34 +54,27 @@
     <!-- Navbar -->
     <nav class="navbar navbar-light mb-4">
       <div class="container d-flex justify-content-between align-items-center">
-        <a class="navbar-brand fw-bold text-danger" href="#"
-          >Smart CV Analyzer</a
+        <a
+          class="navbar-brand fw-bold text-danger"
+          href="{{ url_for('home') }}"
         >
+          Smart CV Analyzer
+        </a>
         <div>
-          <!-- Nút chuyển sang HR Hot Jobs -->
           <a
-            href="{{ url_for('hr_hot_jobs_page') }}"
-            class="btn btn-outline-danger fw-bold me-2"
+            href="{{ url_for('home') }}"
+            class="btn btn-outline-danger fw-bold"
           >
-            Hot Jobs
-          </a>
-          <a href="/hr" class="btn btn-outline-danger fw-bold me-2"
-            >Dành cho HR
+            Home
           </a>
         </div>
       </div>
     </nav>
 
     <div class="container">
-      <!--  Hot Jobs -->
-      <div id="hotJobsSection" class="mb-4" style="display: none">
-        <h5 class="mb-3">Hot Jobs</h5>
-        <div id="hotJobs" class="row"></div>
-      </div>
-
       <!-- Upload CV -->
       <div class="card p-4">
-        <h5 class="mb-3">Tải CV của bạn (PDF / DOCX / Hình ảnh)</h5>
+        <h5 class="mb-3">Upload your CV (PDF / DOCX / image)</h5>
         <form id="cvForm" enctype="multipart/form-data">
           <div class="input-group mb-3">
             <input
@@ -92,25 +84,23 @@
               accept=".pdf,.docx,.txt,.png,.jpg,.jpeg"
               required
             />
-            <button class="btn btn-brand" type="submit">Phân tích CV</button>
+            <button class="btn btn-brand" type="submit">CV analysis</button>
           </div>
         </form>
 
-        <!-- Kết quả -->
+        <!-- Result -->
         <div id="result" style="display: none">
           <hr />
-          <h5>Thông tin trích xuất</h5>
+          <h5>Extracted information</h5>
           <ul id="nerInfo" class="list-group mb-4"></ul>
 
-          <h5>Việc làm phù hợp</h5>
+          <h5>Suitable jobs</h5>
           <table class="table table-bordered align-middle text-center">
             <thead class="table-warning">
               <tr>
                 <th>#</th>
-                <th>Công ty</th>
-                <th>Vị trí</th>
-                <th>Similarity</th>
-                <th>Kỹ năng</th>
+                <th>Company</th>
+                <th>Location</th>
                 <th>Final Score</th>
               </tr>
             </thead>
@@ -127,45 +117,7 @@
     </div>
 
     <script>
-      // HOT JOBS
-      async function fetchHotJobs() {
-        try {
-          const res = await fetch("/dashboard_stats");
-          const data = await res.json();
-          const hotJobsDiv = document.getElementById("hotJobs");
-          const hotJobsSection = document.getElementById("hotJobsSection");
-          hotJobsDiv.innerHTML = "";
-
-          if (!data.hot_jobs || data.hot_jobs.length === 0) {
-            hotJobsSection.style.display = "none";
-            return;
-          }
-
-          hotJobsSection.style.display = "block";
-
-          data.hot_jobs.forEach((job) => {
-            const col = document.createElement("div");
-            col.className = "col-md-4 mb-3";
-            col.innerHTML = `
-              <div class="card shadow-sm">
-                <div class="card-body">
-                  <h6 class="card-title">${job["Job Title"]}</h6>
-                  <p class="card-subtitle mb-2 text-muted">${job["Company"]}</p>
-                  <p class="card-text">Applicants: ${job["Applicants"]}</p>
-                  <p class="card-text">Avg Similarity: ${job["Avg_Similarity"]}</p>
-                </div>
-              </div>`;
-            hotJobsDiv.appendChild(col);
-          });
-        } catch (err) {
-          console.error("Error fetching hot jobs:", err);
-        }
-      }
-
-      fetchHotJobs();
-      setInterval(fetchHotJobs, 15000);
-
-      //  UPLOAD CV
+      // UPLOAD CV
       const form = document.getElementById("cvForm");
       const resultDiv = document.getElementById("result");
       const nerInfo = document.getElementById("nerInfo");
@@ -176,16 +128,19 @@
         e.preventDefault();
         const data = new FormData(form);
         resultDiv.style.display = "none";
-        jobTable.innerHTML = `<tr><td colspan="6"> Đang phân tích CV...</td></tr>`;
+        jobTable.innerHTML = `<tr><td colspan="4">Đang phân tích CV...</td></tr>`;
 
         try {
-          const res = await fetch("/upload", { method: "POST", body: data });
+          const res = await fetch("/upload", {
+            method: "POST",
+            body: data,
+          });
           const json = await res.json();
-          if (json.error) throw new Error(json.error || "Lỗi server");
+          if (json.error) throw new Error(json.error);
           renderResult(json);
         } catch (err) {
-          alert(" " + err.message);
-          jobTable.innerHTML = `<tr><td colspan="6"> Lỗi phân tích CV</td></tr>`;
+          alert(err.message);
+          jobTable.innerHTML = `<tr><td colspan="4">CV analysis error</td></tr>`;
         }
       });
 
@@ -193,25 +148,17 @@
         resultDiv.style.display = "block";
 
         const skills = data.ner?.skills
-          ? Object.entries(data.ner.skills)
-              .map(([skill, info]) => {
-                let s = skill;
-                if (info.level) s += ` (${info.level}`;
-                if (info.years) s += `, ${info.years} năm`;
-                if (info.level) s += `)`;
-                return s;
-              })
-              .join(", ")
+          ? Object.keys(data.ner.skills).join(", ")
           : "Không có";
 
         nerInfo.innerHTML = `
-          <li class="list-group-item"><b>Họ tên:</b> ${
-            data.ner?.name || "Không rõ"
+          <li class="list-group-item"><b>Full name:</b> ${
+            data.ner?.name || "hollow"
           }</li>
           <li class="list-group-item"><b>Email:</b> ${
-            data.ner?.email || "Không có"
+            data.ner?.email || "hollow"
           }</li>
-          <li class="list-group-item"><b>Kỹ năng:</b> ${skills}</li>
+          <li class="list-group-item"><b>Skill:</b> ${skills}</li>
         `;
 
         jobTable.innerHTML = data.recommendations
@@ -221,8 +168,6 @@
             <td>${i + 1}</td>
             <td>${j.Company}</td>
             <td>${j.Job}</td>
-            <td>${j.Similarity}</td>
-            <td>${j.Skill}</td>
             <td class="fw-bold text-danger">${j.Final_Score}</td>
           </tr>
         `
@@ -237,7 +182,7 @@
             labels: data.recommendations.map((j) => j.Job),
             datasets: [
               {
-                label: "Điểm phù hợp (%)",
+                label: "Matching points (%)",
                 data: data.recommendations.map((j) =>
                   parseFloat(j.Final_Score.replace("%", ""))
                 ),
@@ -247,10 +192,9 @@
           },
           options: {
             responsive: true,
-            plugins: {
-              tooltip: { callbacks: { label: (ctx) => ctx.raw + "%" } },
+            scales: {
+              y: { beginAtZero: true, max: 100 },
             },
-            scales: { y: { beginAtZero: true, max: 100 } },
           },
         });
       }

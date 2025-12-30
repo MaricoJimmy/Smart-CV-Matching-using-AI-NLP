@@ -3350,3 +3350,174 @@ TypeError: Object of type float32 is not JSON serializable
 2025-10-24 13:45:58,698 - INFO - 127.0.0.1 - - [24/Oct/2025 13:45:58] "[33mGET /dashboard_stats HTTP/1.1[0m" 404 -
 2025-10-24 13:46:04,194 - INFO - 127.0.0.1 - - [24/Oct/2025 13:46:04] "POST /upload HTTP/1.1" 200 -
 2025-10-24 13:46:12,705 - INFO -  * Detected change in 'E:\\project\\ner_utils.py', reloading
+2025-12-31 00:30:04,818 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:30:04,819 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 00:33:47,116 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:33:47,116 - INFO - Load pretrained SentenceTransformer: models/ranking_model
+2025-12-31 00:40:14,614 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:40:14,614 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 00:40:19,047 - INFO - Save model to models/ranking_model
+2025-12-31 00:40:19,290 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:40:19,290 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 00:40:19,290 - INFO - Scheduler started
+2025-12-31 00:40:19,312 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 00:40:19,312 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 00:40:19,313 - INFO -  * Restarting with stat
+2025-12-31 00:40:25,468 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:40:25,468 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 00:40:29,856 - INFO - Save model to models/ranking_model
+2025-12-31 00:40:30,031 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:40:30,032 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 00:40:30,032 - INFO - Scheduler started
+2025-12-31 00:40:30,040 - WARNING -  * Debugger is active!
+2025-12-31 00:40:30,044 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 00:42:01,520 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:01] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-31 00:42:01,704 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:01] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-31 00:42:01,706 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:01] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-31 00:42:01,756 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:01] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=1xB58ofcFCrpsWANac0u HTTP/1.1" 200 -
+2025-12-31 00:42:01,774 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:01] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-31 00:42:04,363 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-31 00:42:04,384 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:04] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-31 00:42:04,389 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:04] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-31 00:42:04,405 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:04] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=1xB58ofcFCrpsWANac0u HTTP/1.1[0m" 304 -
+2025-12-31 00:42:04,420 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:04] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-31 00:42:13,800 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:13] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-31 00:42:13,837 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:13] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-31 00:42:14,017 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:14] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-31 00:42:14,376 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:14] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=1xB58ofcFCrpsWANac0u HTTP/1.1" 200 -
+2025-12-31 00:42:14,641 - INFO - 127.0.0.1 - - [31/Dec/2025 00:42:14] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-31 00:45:00,412 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:45:00,412 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 00:45:04,433 - INFO - Save model to models/ranking_model
+2025-12-31 00:45:04,607 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:45:04,607 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 00:45:04,607 - INFO - Scheduler started
+2025-12-31 00:45:04,625 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 00:45:04,626 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 00:45:04,627 - INFO -  * Restarting with stat
+2025-12-31 00:45:10,905 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:45:10,905 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 00:45:15,782 - INFO - Save model to models/ranking_model
+2025-12-31 00:45:15,950 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:45:15,950 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 00:45:15,950 - INFO - Scheduler started
+2025-12-31 00:45:15,958 - WARNING -  * Debugger is active!
+2025-12-31 00:45:15,962 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 00:45:36,458 - INFO - 127.0.0.1 - - [31/Dec/2025 00:45:36] "GET / HTTP/1.1" 200 -
+2025-12-31 00:45:37,411 - INFO - 127.0.0.1 - - [31/Dec/2025 00:45:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-31 00:45:50,337 - INFO - 127.0.0.1 - - [31/Dec/2025 00:45:50] "POST /upload HTTP/1.1" 200 -
+2025-12-31 00:46:02,190 - INFO - 127.0.0.1 - - [31/Dec/2025 00:46:02] "GET / HTTP/1.1" 200 -
+2025-12-31 00:46:03,989 - INFO - 127.0.0.1 - - [31/Dec/2025 00:46:03] "GET / HTTP/1.1" 200 -
+2025-12-31 00:46:06,449 - INFO - 127.0.0.1 - - [31/Dec/2025 00:46:06] "GET / HTTP/1.1" 200 -
+2025-12-31 00:48:11,785 - INFO - 127.0.0.1 - - [31/Dec/2025 00:48:11] "GET / HTTP/1.1" 200 -
+2025-12-31 00:48:14,815 - INFO - 127.0.0.1 - - [31/Dec/2025 00:48:14] "[33mGET /templates/hr.html HTTP/1.1[0m" 404 -
+2025-12-31 00:48:19,790 - INFO - 127.0.0.1 - - [31/Dec/2025 00:48:19] "[33mGET /templates/hr.html HTTP/1.1[0m" 404 -
+2025-12-31 00:48:37,064 - INFO - 127.0.0.1 - - [31/Dec/2025 00:48:37] "GET / HTTP/1.1" 200 -
+2025-12-31 00:48:44,087 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,095 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,103 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,104 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,115 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,120 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,125 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,130 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,133 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,690 - WARNING - Cannot set gray stroke color because /'P20' is an invalid float value
+2025-12-31 00:48:44,690 - WARNING - Cannot set gray non-stroke color because /'P20' is an invalid float value
+2025-12-31 00:48:44,691 - WARNING - Cannot set gray stroke color because /'P21' is an invalid float value
+2025-12-31 00:48:44,691 - WARNING - Cannot set gray non-stroke color because /'P21' is an invalid float value
+2025-12-31 00:48:44,691 - WARNING - Cannot set gray stroke color because /'P26' is an invalid float value
+2025-12-31 00:48:44,691 - WARNING - Cannot set gray non-stroke color because /'P26' is an invalid float value
+2025-12-31 00:48:44,980 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:44,985 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:45,566 - WARNING - Cannot set gray stroke color because /'P36' is an invalid float value
+2025-12-31 00:48:45,566 - WARNING - Cannot set gray non-stroke color because /'P36' is an invalid float value
+2025-12-31 00:48:45,567 - WARNING - Cannot set gray stroke color because /'P41' is an invalid float value
+2025-12-31 00:48:45,567 - WARNING - Cannot set gray non-stroke color because /'P41' is an invalid float value
+2025-12-31 00:48:45,730 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 00:48:45,765 - WARNING - Cannot set gray stroke color because /'P46' is an invalid float value
+2025-12-31 00:48:45,765 - WARNING - Cannot set gray non-stroke color because /'P46' is an invalid float value
+2025-12-31 00:48:45,766 - WARNING - Cannot set gray stroke color because /'P51' is an invalid float value
+2025-12-31 00:48:45,766 - WARNING - Cannot set gray non-stroke color because /'P51' is an invalid float value
+2025-12-31 00:48:45,856 - INFO - 127.0.0.1 - - [31/Dec/2025 00:48:45] "POST /upload HTTP/1.1" 200 -
+2025-12-31 00:59:55,717 - INFO - Use pytorch device_name: cpu
+2025-12-31 00:59:55,718 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 00:59:59,785 - INFO - Save model to models/ranking_model
+2025-12-31 00:59:59,946 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:59:59,946 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 00:59:59,946 - INFO - Scheduler started
+2025-12-31 00:59:59,962 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 00:59:59,962 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 00:59:59,963 - INFO -  * Restarting with stat
+2025-12-31 01:00:06,447 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:00:06,447 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:00:10,392 - INFO - Save model to models/ranking_model
+2025-12-31 01:00:10,550 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:00:10,550 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:00:10,550 - INFO - Scheduler started
+2025-12-31 01:00:10,558 - WARNING -  * Debugger is active!
+2025-12-31 01:00:10,561 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:05:40,071 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:05:40,071 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:05:44,109 - INFO - Save model to models/ranking_model
+2025-12-31 01:05:44,273 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:05:44,273 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:05:44,273 - INFO - Scheduler started
+2025-12-31 01:05:44,299 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:05:44,299 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:05:44,300 - INFO -  * Restarting with stat
+2025-12-31 01:05:51,417 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:05:51,417 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:05:55,938 - INFO - Save model to models/ranking_model
+2025-12-31 01:05:56,118 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:05:56,118 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:05:56,118 - INFO - Scheduler started
+2025-12-31 01:05:56,128 - WARNING -  * Debugger is active!
+2025-12-31 01:05:56,132 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:10:28,374 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:10:28,375 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:10:32,471 - INFO - Save model to models/ranking_model
+2025-12-31 01:10:32,632 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:10:32,632 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:10:32,632 - INFO - Scheduler started
+2025-12-31 01:10:32,654 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 01:10:32,655 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 01:10:32,656 - INFO -  * Restarting with stat
+2025-12-31 01:10:40,868 - INFO - Use pytorch device_name: cpu
+2025-12-31 01:10:40,869 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 01:10:46,000 - INFO - Save model to models/ranking_model
+2025-12-31 01:10:46,228 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:10:46,228 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 01:10:46,228 - INFO - Scheduler started
+2025-12-31 01:10:46,238 - WARNING -  * Debugger is active!
+2025-12-31 01:10:46,243 - INFO -  * Debugger PIN: 960-560-375
+2025-12-31 01:11:52,880 - INFO - 127.0.0.1 - - [31/Dec/2025 01:11:52] "GET / HTTP/1.1" 200 -
+2025-12-31 01:12:19,355 - INFO - 127.0.0.1 - - [31/Dec/2025 01:12:19] "GET / HTTP/1.1" 200 -
+2025-12-31 01:12:44,193 - INFO - 127.0.0.1 - - [31/Dec/2025 01:12:44] "GET / HTTP/1.1" 200 -
+2025-12-31 01:13:02,907 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,908 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,909 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,912 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,915 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,918 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,920 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,921 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,923 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,924 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,926 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,928 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,930 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:02,933 - WARNING - Cannot set gray stroke color because /'P10' is an invalid float value
+2025-12-31 01:13:02,933 - WARNING - Cannot set gray non-stroke color because /'P10' is an invalid float value
+2025-12-31 01:13:03,531 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:03,532 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:03,536 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:03,539 - WARNING - Could get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2025-12-31 01:13:03,543 - WARNING - Cannot set gray stroke color because /'P30' is an invalid float value
+2025-12-31 01:13:03,543 - WARNING - Cannot set gray non-stroke color because /'P30' is an invalid float value
+2025-12-31 01:13:03,715 - INFO - 127.0.0.1 - - [31/Dec/2025 01:13:03] "POST /upload HTTP/1.1" 200 -
