@@ -4,14 +4,132 @@ import os
 import pickle
 import numpy as np
 import pandas as pd
+
+# -------------------------
+# Skill lexicon utilities
+# -------------------------
+def _load_skill_lexicon():
+    """Load a skills lexicon from common dataset files. Returns a list[str] lowercased."""
+    candidates = [
+        os.path.join("datasets", "processed", "job_all_skills_cleaned.csv"),
+        os.path.join("datasets", "processed", "job_top_skills.csv"),
+        os.path.join("datasets", "job_all_skills_cleaned.csv"),
+        os.path.join("datasets", "job_top_skills.csv"),
+    ]
+    for path in candidates:
+        if os.path.exists(path):
+            try:
+                df = pd.read_csv(path)
+                # common column names
+                for col in ["skill", "skills", "Skill", "Skills", "skill_name", "name"]:
+                    if col in df.columns:
+                        skills = df[col].astype(str).str.strip().str.lower()
+                        skills = skills[skills.str.len() > 1].dropna().tolist()
+                        # if frequency exists, keep most frequent to speed up
+                        if "frequency" in df.columns:
+                            df2 = df[[col, "frequency"]].copy()
+                            df2[col] = df2[col].astype(str).str.strip().str.lower()
+                            df2 = df2.dropna()
+                            df2 = df2[df2[col].str.len() > 1]
+                            df2 = df2.sort_values("frequency", ascending=False)
+                            skills = df2[col].tolist()
+                        # de-dup preserve order
+                        seen=set()
+                        out=[]
+                        for s in skills:
+                            if s not in seen:
+                                seen.add(s); out.append(s)
+                        return out[:800]  # cap for speed
+            except Exception:
+                continue
+    return []
+
+_SKILL_LEXICON = _load_skill_lexicon()
+
+def _extract_skills_by_lexicon(text: str):
+    """Extract skills by exact/word-boundary match using the loaded lexicon."""
+    if not text:
+        return []
+    t = text.lower()
+    found = []
+    if not _SKILL_LEXICON:
+        return found
+    # quick filter to avoid scanning very long lexicon for very short texts
+    for skill in _SKILL_LEXICON:
+        if len(skill) <= 2:
+            continue
+        # word boundary for alnum skills; fallback to simple contains for symbols like 'c++'
+        if re.match(r"^[a-z0-9][a-z0-9 .+#/-]*[a-z0-9]$", skill):
+            pattern = r"\b" + re.escape(skill) + r"\b"
+            if re.search(pattern, t):
+                found.append(skill)
+        else:
+            if skill in t:
+                found.append(skill)
+    # de-dup preserve order
+    seen=set(); out=[]
+    for s in found:
+        if s not in seen:
+            seen.add(s); out.append(s)
+    return out
+
+def _attach_job_text_if_missing(job_meta: list):
+    """If job_meta items don't contain job_text, attach it from datasets/processed/job_small.csv by row order."""
+    need = any(("job_text" not in j) or (not str(j.get("job_text","")).strip()) for j in job_meta[:10])
+    if not need:
+        return job_meta
+    candidates = [
+        os.path.join("datasets", "processed", "job_small.csv"),
+        os.path.join("datasets", "job_small.csv"),
+    ]
+    for path in candidates:
+        if os.path.exists(path):
+            df = pd.read_csv(path, encoding="utf-8", engine="python")
+            # choose the text column
+            text_col = None
+            for col in ["job_text", "text", "description", "job_description", "combined_text"]:
+                if col in df.columns:
+                    text_col = col
+                    break
+            if text_col is None:
+                continue
+            texts = df[text_col].astype(str).fillna("").tolist()
+            if len(texts) != len(job_meta):
+                # best-effort: match by min length
+                n = min(len(texts), len(job_meta))
+            else:
+                n = len(job_meta)
+            for i in range(n):
+                if ("job_text" not in job_meta[i]) or (not str(job_meta[i].get("job_text","")).strip()):
+                    job_meta[i]["job_text"] = texts[i]
+            break
+    return job_meta
+
+def _infer_title_from_text(job_text: str, fallback: str = "Job"):
+    if not job_text:
+        return fallback
+    # take first ~8 words and title-case
+    words = re.findall(r"[A-Za-z][A-Za-z+/#-]*", job_text)[:8]
+    if not words:
+        return fallback
+    title = " ".join(words)
+    return title.title()
 import re
-import cv2
-import pytesseract
+try:
+    import cv2
+except Exception:
+    cv2 = None
+try:
+    import pytesseract
+except Exception:
+    pytesseract = None
 import logging
 from sentence_transformers import SentenceTransformer
 import faiss
 from werkzeug.utils import secure_filename
 from ner_utils import extract_ner_fields
+from cv_matching import compute_similarity_scores, build_final_results
+from job_ranking import rank_top_n
 
 # CONFIG
 
@@ -65,18 +183,27 @@ if os.path.exists(JOB_VECTORS_FILE) and os.path.exists(JOB_META_FILE):
     job_vectors = np.load(JOB_VECTORS_FILE)
     with open(JOB_META_FILE, "rb") as f:
         job_meta = pickle.load(f)
+
+    job_meta = _attach_job_text_if_missing(job_meta)
     print("✅ Loaded cached job vectors & metadata.")
 else:
     job_texts = job_df[text_col].astype(str).fillna("").tolist()
-    # encode with normalization so embeddings are unit vectors
-    job_vectors = ranking_model.encode(job_texts, show_progress_bar=True, normalize_embeddings=True)
+
+    job_vectors = ranking_model.encode(
+        job_texts,
+        show_progress_bar=True,
+        normalize_embeddings=True
+    )
+
     job_meta = job_df.to_dict(orient="records")
+
     np.save(JOB_VECTORS_FILE, job_vectors)
     with open(JOB_META_FILE, "wb") as f:
         pickle.dump(job_meta, f)
-    print("✅ Saved job vectors.")
 
-# Ensure job_vectors dtype float32 for faiss and dot-product
+    print("💾 Saved job vectors.")
+
+# Ensure dtype for FAISS
 job_vectors = np.asarray(job_vectors, dtype="float32")
 
 
@@ -305,6 +432,6 @@ def job_detail(job_idx):
     }
     return jsonify(details)
 
-
 if __name__ == "__main__":
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    print("✅ Open: http://127.0.0.1:5000")
+    app.run(debug=True, host="127.0.0.1", port=5000, use_reloader=False)
