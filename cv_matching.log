@@ -3879,3 +3879,24 @@ TypeError: Object of type float32 is not JSON serializable
 2025-12-31 02:17:21,600 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:21] "POST /upload HTTP/1.1" 200 -
 2025-12-31 02:17:39,402 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:39] "GET / HTTP/1.1" 200 -
 2025-12-31 02:17:40,094 - INFO - 127.0.0.1 - - [31/Dec/2025 02:17:40] "GET / HTTP/1.1" 200 -
+2025-12-31 07:49:34,148 - INFO - Use pytorch device_name: cpu
+2025-12-31 07:49:34,148 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 07:49:37,073 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-12-31 07:49:50,436 - INFO - Save model to models/ranking_model
+2025-12-31 07:49:50,578 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 07:49:50,578 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 07:49:50,578 - INFO - Scheduler started
+2025-12-31 07:49:50,606 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-31 07:49:50,606 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-31 07:49:50,626 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-31 07:49:56,286 - INFO - Use pytorch device_name: cpu
+2025-12-31 07:49:56,286 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-31 07:50:00,575 - INFO - Save model to models/ranking_model
+2025-12-31 07:50:00,705 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 07:50:00,705 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2025-12-31 07:50:00,705 - INFO - Scheduler started
+2025-12-31 07:50:00,712 - WARNING -  * Debugger is active!
+2025-12-31 07:50:00,715 - INFO -  * Debugger PIN: 131-562-456
+2025-12-31 07:50:59,383 - INFO - 127.0.0.1 - - [31/Dec/2025 07:50:59] "GET / HTTP/1.1" 200 -
+2025-12-31 07:50:59,862 - INFO - 127.0.0.1 - - [31/Dec/2025 07:50:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
