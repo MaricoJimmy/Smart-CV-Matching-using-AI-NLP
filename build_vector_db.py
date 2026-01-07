@@ -8,9 +8,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from gensim.models import Word2Vec
 
 
-# =============================
 # PATHS 
-# =============================
+
 resume_full_path = "datasets/processed/clean_resumes.csv"
 job_full_path    = "datasets/processed/clean_jobs.csv"
 
@@ -20,15 +19,15 @@ job_small_path    = "datasets/processed/job_small.csv"
 os.makedirs("vector_db", exist_ok=True)
 
 
-# =============================
+
 # LOAD DATA
-# =============================
+
 def create_small_dataset(full_path, small_path, n=200):
     if not os.path.exists(small_path):
         df = pd.read_csv(full_path)
         df_small = df.sample(n=min(n, len(df)), random_state=42)
         df_small.to_csv(small_path, index=False)
-        print(f"✅ Created dataset: {small_path}")
+        print(f" Created dataset: {small_path}")
     else:
         print(f" Small dataset exists: {small_path}")
 
@@ -40,9 +39,9 @@ resume_df = pd.read_csv(resume_small_path)
 job_df = pd.read_csv(job_small_path)
 
 
-# =============================
+
 # TEXT NORMALIZATION
-# =============================
+
 print("\n Normalizing text columns...")
 
 resume_df["resume_file"] = resume_df["resume_text"].fillna("").astype(str)
@@ -55,9 +54,9 @@ documents = resume_texts + job_texts
 print(f"Resumes: {len(resume_texts)}, Jobs: {len(job_texts)}")
 
 
-# =============================
-# 1️⃣ TF-IDF
-# =============================
+
+#  TF-IDF
+
 print("\n Building TF-IDF vectors...")
 
 tfidf = TfidfVectorizer(
@@ -69,12 +68,12 @@ tfidf = TfidfVectorizer(
 tfidf_matrix = tfidf.fit_transform(documents).toarray()
 
 np.save("vector_db/tfidf_vectors.npy", tfidf_matrix)
-print("✅ Saved: vector_db/tfidf_vectors.npy")
+print(" Saved: vector_db/tfidf_vectors.npy")
 
 
-# =============================
-# 2️⃣ WORD2VEC
-# =============================
+
+# WORD2VEC
+
 print("\n Training Word2Vec...")
 
 tokens = [doc.split() for doc in documents]
@@ -96,12 +95,12 @@ def doc_vector(words):
 word2vec_vectors = np.array([doc_vector(doc) for doc in tokens])
 
 np.save("vector_db/word2vec_vectors.npy", word2vec_vectors)
-print("✅ Saved: vector_db/word2vec_vectors.npy")
+print(" Saved: vector_db/word2vec_vectors.npy")
 
 
-# =============================
+
 # SENTENCE-BERT + FAISS
-# =============================
+
 print("\n Generating SBERT embeddings & FAISS index...")
 
 model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")

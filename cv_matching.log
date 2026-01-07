@@ -11013,3 +11013,625 @@ TypeError: Object of type float32 is not JSON serializable
 2026-01-07 11:16:45,550 - INFO - 127.0.0.1 - - [07/Jan/2026 11:16:45] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
 2026-01-07 11:16:45,565 - INFO - 127.0.0.1 - - [07/Jan/2026 11:16:45] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
 2026-01-07 11:16:45,567 - INFO - 127.0.0.1 - - [07/Jan/2026 11:16:45] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:20:39,704 - INFO - Use pytorch device_name: cpu
+2026-01-07 11:20:39,705 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 11:20:43,572 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 11:20:43,853 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 11:20:43,854 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 11:20:43,854 - INFO - Scheduler started
+2026-01-07 11:20:43,896 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 11:20:43,896 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 11:20:43,898 - INFO -  * Restarting with stat
+2026-01-07 11:21:05,582 - INFO - Use pytorch device_name: cpu
+2026-01-07 11:21:05,582 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 11:21:09,881 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 11:21:10,453 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 11:21:10,453 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 11:21:10,454 - INFO - Scheduler started
+2026-01-07 11:21:10,488 - WARNING -  * Debugger is active!
+2026-01-07 11:21:10,507 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 11:21:11,684 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:11] "GET / HTTP/1.1" 200 -
+2026-01-07 11:21:12,047 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,057 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,066 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,081 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,083 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,130 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,147 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,152 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:21:12,229 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-07 11:21:50,035 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "GET /news HTTP/1.1" 200 -
+2026-01-07 11:21:50,079 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,092 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,098 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,100 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,112 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,116 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,126 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:21:50,130 - INFO - 127.0.0.1 - - [07/Jan/2026 11:21:50] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,493 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "GET /upload HTTP/1.1" 200 -
+2026-01-07 11:22:10,551 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,557 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,565 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,571 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,582 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,587 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,592 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:10,640 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:10] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,194 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "GET /score HTTP/1.1" 200 -
+2026-01-07 11:22:12,234 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,240 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,247 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,255 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,260 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,267 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,273 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:12,631 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:12] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,022 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "GET /upload HTTP/1.1" 200 -
+2026-01-07 11:22:17,065 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,075 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,079 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,085 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,093 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,098 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,103 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:17,133 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:17] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,577 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "GET /score HTTP/1.1" 200 -
+2026-01-07 11:22:24,622 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,631 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,634 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,640 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,646 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,658 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,659 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:24,718 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:24] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,610 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 11:22:25,654 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,661 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,665 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,672 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,682 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,687 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,694 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:25,740 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:25] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,852 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "GET /score HTTP/1.1" 200 -
+2026-01-07 11:22:32,899 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,909 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,914 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,922 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,930 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,934 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:32,941 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:32] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:33,003 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:33] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 11:22:39,858 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:39] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 11:22:39,908 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:39] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 11:22:39,914 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:39] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 11:22:39,926 - INFO - 127.0.0.1 - - [07/Jan/2026 11:22:39] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:03,632 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:29:03,633 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:29:10,082 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:29:10,369 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:29:10,370 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:29:10,370 - INFO - Scheduler started
+2026-01-07 13:29:10,396 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 13:29:10,397 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 13:29:10,399 - INFO -  * Restarting with stat
+2026-01-07 13:29:20,625 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:29:20,625 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:29:26,277 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:29:26,554 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:29:26,554 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:29:26,554 - INFO - Scheduler started
+2026-01-07 13:29:26,571 - WARNING -  * Debugger is active!
+2026-01-07 13:29:26,576 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:29:26,961 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:26] "GET / HTTP/1.1" 200 -
+2026-01-07 13:29:27,112 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,118 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,122 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,131 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,140 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,142 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,207 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:29:27,209 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:27] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:29:29,533 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-07 13:29:34,926 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "GET /news HTTP/1.1" 200 -
+2026-01-07 13:29:34,955 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,963 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,974 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,976 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,981 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,984 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,989 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:29:34,990 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:34] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,927 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "GET /upload HTTP/1.1" 200 -
+2026-01-07 13:29:56,954 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,957 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,963 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,968 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,971 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,974 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:29:56,977 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:56] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:29:57,010 - INFO - 127.0.0.1 - - [07/Jan/2026 13:29:57] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:03,485 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,487 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,488 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,491 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,494 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,497 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,500 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,503 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,507 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,510 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,513 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,515 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:03,517 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:04,222 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:04,224 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:04,227 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:04,230 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 13:30:04,454 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:04] "POST /api/upload HTTP/1.1" 200 -
+2026-01-07 13:30:07,861 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:07] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 13:30:08,207 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:08] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:08,209 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:08] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:08,214 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:08] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,464 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "GET /score HTTP/1.1" 200 -
+2026-01-07 13:30:17,484 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,636 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,637 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,640 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,646 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,646 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,647 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:17,720 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:17] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,507 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 13:30:22,528 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,534 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,534 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,536 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,539 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,546 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,548 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:22,578 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:22] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:37,207 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:37] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 13:30:37,227 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:37] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:37,232 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:37] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:37,235 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:37] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,550 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "GET / HTTP/1.1" 200 -
+2026-01-07 13:30:41,567 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,575 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,579 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,583 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,590 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,592 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,597 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:41,599 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:41] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,910 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "GET /news HTTP/1.1" 200 -
+2026-01-07 13:30:51,932 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,935 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,939 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,942 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,946 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,950 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,959 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:30:51,962 - INFO - 127.0.0.1 - - [07/Jan/2026 13:30:51] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,163 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "GET / HTTP/1.1" 200 -
+2026-01-07 13:31:27,181 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,192 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,195 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,205 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,206 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,208 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,220 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:31:27,222 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:27] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,166 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "GET /news HTTP/1.1" 200 -
+2026-01-07 13:31:37,189 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,194 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,196 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,198 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,204 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,206 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,220 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:31:37,224 - INFO - 127.0.0.1 - - [07/Jan/2026 13:31:37] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:51:25,048 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:51:25,048 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:51:31,128 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:51:31,325 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:51:31,325 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:51:31,325 - INFO - Scheduler started
+2026-01-07 13:51:31,339 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 13:51:31,339 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 13:51:31,341 - INFO -  * Restarting with stat
+2026-01-07 13:51:40,466 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:51:40,466 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:51:46,471 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:51:46,789 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:51:46,789 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:51:46,790 - INFO - Scheduler started
+2026-01-07 13:51:46,804 - WARNING -  * Debugger is active!
+2026-01-07 13:51:46,808 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:51:47,249 - INFO - 127.0.0.1 - - [07/Jan/2026 13:51:47] "[33mGET /news HTTP/1.1[0m" 404 -
+2026-01-07 13:52:02,833 - INFO - 127.0.0.1 - - [07/Jan/2026 13:52:02] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-07 13:52:05,762 - INFO - 127.0.0.1 - - [07/Jan/2026 13:52:05] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-07 13:52:14,954 - INFO - 127.0.0.1 - - [07/Jan/2026 13:52:14] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-07 13:52:18,592 - INFO - 127.0.0.1 - - [07/Jan/2026 13:52:18] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-07 13:52:20,572 - INFO - 127.0.0.1 - - [07/Jan/2026 13:52:20] "[33mGET /upload HTTP/1.1[0m" 404 -
+2026-01-07 13:53:57,240 - INFO -  * Detected change in 'E:\\project\\app1.py', reloading
+2026-01-07 13:53:57,997 - INFO -  * Restarting with stat
+2026-01-07 13:54:05,421 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:54:05,421 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:54:11,676 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:54:11,975 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:54:11,975 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:54:11,976 - INFO - Scheduler started
+2026-01-07 13:54:11,989 - WARNING -  * Debugger is active!
+2026-01-07 13:54:11,999 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:54:26,616 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:54:26,617 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:54:32,853 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:54:33,043 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:54:33,043 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:54:33,043 - INFO - Scheduler started
+2026-01-07 13:54:33,056 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 13:54:33,056 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 13:54:33,058 - INFO -  * Restarting with stat
+2026-01-07 13:54:39,571 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:54:39,571 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:54:45,112 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:54:45,320 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:54:45,320 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:54:45,320 - INFO - Scheduler started
+2026-01-07 13:54:45,328 - WARNING -  * Debugger is active!
+2026-01-07 13:54:45,331 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:55:53,987 - INFO - 127.0.0.1 - - [07/Jan/2026 13:55:53] "[33mGET /jobs HTTP/1.1[0m" 404 -
+2026-01-07 13:55:55,179 - INFO - 127.0.0.1 - - [07/Jan/2026 13:55:55] "[33mGET /jobs HTTP/1.1[0m" 404 -
+2026-01-07 13:56:42,188 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2026-01-07 13:56:42,871 - INFO -  * Restarting with stat
+2026-01-07 13:56:53,446 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:56:53,446 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:57:00,539 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:57:00,786 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:57:00,786 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:57:00,786 - INFO - Scheduler started
+2026-01-07 13:57:00,804 - WARNING -  * Debugger is active!
+2026-01-07 13:57:00,813 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:57:01,210 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:01] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 13:57:01,325 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:01] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:01,331 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:01] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:01,333 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:01] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,916 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "GET / HTTP/1.1" 200 -
+2026-01-07 13:57:03,936 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,944 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,948 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,958 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,959 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,963 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,981 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:03,983 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:03] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:05,984 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:05] "GET /news HTTP/1.1" 200 -
+2026-01-07 13:57:06,003 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,014 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,015 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,021 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,025 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,027 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,034 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:06,036 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:06] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,705 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "GET /upload HTTP/1.1" 200 -
+2026-01-07 13:57:07,723 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,730 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,731 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,733 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,739 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,741 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,744 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:07,761 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:07] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,104 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 13:57:09,122 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,124 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,130 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,133 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,137 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,138 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,143 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,169 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,714 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "GET /score HTTP/1.1" 200 -
+2026-01-07 13:57:09,735 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,739 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,745 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,747 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,749 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,753 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,756 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:09,799 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:09] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:11,828 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:11] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 13:57:11,844 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:11] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:11,850 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:11] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:11,852 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:11] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:14,333 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:14] "[33mGET /job_detail/8 HTTP/1.1[0m" 404 -
+2026-01-07 13:57:20,570 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "GET /score HTTP/1.1" 200 -
+2026-01-07 13:57:20,590 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,591 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,597 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,599 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,600 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,605 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,606 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:57:20,644 - INFO - 127.0.0.1 - - [07/Jan/2026 13:57:20] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:57:46,532 - INFO -  * Detected change in 'E:\\project\\app.py', reloading
+2026-01-07 13:57:47,181 - INFO -  * Restarting with stat
+2026-01-07 13:57:57,609 - INFO - Use pytorch device_name: cpu
+2026-01-07 13:57:57,609 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 13:58:03,211 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 13:58:03,483 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 13:58:03,483 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 13:58:03,483 - INFO - Scheduler started
+2026-01-07 13:58:03,500 - WARNING -  * Debugger is active!
+2026-01-07 13:58:03,504 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 13:58:03,819 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:03] "GET /score HTTP/1.1" 200 -
+2026-01-07 13:58:04,048 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,053 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,058 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,061 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,064 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,065 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,066 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:04,103 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:04] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 13:58:06,776 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:06] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 13:58:06,794 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:06] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 13:58:06,798 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:06] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 13:58:06,801 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:06] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 13:58:08,346 - INFO - 127.0.0.1 - - [07/Jan/2026 13:58:08] "GET /job_detail/8 HTTP/1.1" 200 -
+2026-01-07 14:02:54,564 - INFO -  * Detected change in 'E:\\project\\build_vector_db.py', reloading
+2026-01-07 14:02:55,308 - INFO -  * Restarting with stat
+2026-01-07 14:05:03,300 - INFO - Use pytorch device_name: cpu
+2026-01-07 14:05:03,300 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 14:05:09,631 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 14:05:09,819 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 14:05:09,820 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 14:05:09,820 - INFO - Scheduler started
+2026-01-07 14:05:09,842 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 14:05:09,842 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 14:05:09,843 - INFO -  * Restarting with stat
+2026-01-07 14:05:17,668 - INFO - Use pytorch device_name: cpu
+2026-01-07 14:05:17,668 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 14:05:24,142 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 14:05:24,435 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 14:05:24,435 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 14:05:24,435 - INFO - Scheduler started
+2026-01-07 14:05:24,452 - WARNING -  * Debugger is active!
+2026-01-07 14:05:24,455 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 14:05:24,731 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "GET / HTTP/1.1" 200 -
+2026-01-07 14:05:24,878 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,889 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,890 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,897 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,909 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,911 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,977 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:24,978 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:24] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,916 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "GET / HTTP/1.1" 200 -
+2026-01-07 14:05:26,935 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,947 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,949 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,956 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,965 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,966 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,975 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:26,978 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:26] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:27,349 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-07 14:05:28,615 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "GET /news HTTP/1.1" 200 -
+2026-01-07 14:05:28,651 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,662 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,668 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,675 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,681 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,683 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,691 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:28,693 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:28] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,630 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:05:30,663 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,674 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,676 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,683 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,684 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,684 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,686 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:30,727 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:30] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:37,343 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,355 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,363 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,366 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,384 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,390 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,400 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,406 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:37,410 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:38,101 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:38,104 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:39,016 - WARNING - Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+2026-01-07 14:05:39,194 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "POST /api/upload HTTP/1.1" 200 -
+2026-01-07 14:05:39,947 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 14:05:39,968 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,976 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,984 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,988 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,989 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,993 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:39,996 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:39] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:40,020 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:40] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,867 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "GET /score HTTP/1.1" 200 -
+2026-01-07 14:05:41,891 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,896 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,898 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,906 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,909 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,916 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:41,917 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:41] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:42,006 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:42] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:46,155 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:46] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 14:05:46,179 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:46] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:46,183 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:46] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:46,195 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:46] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:47,746 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:47] "GET /job_detail/90 HTTP/1.1" 200 -
+2026-01-07 14:05:59,112 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 14:05:59,138 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,144 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,151 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,153 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,158 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,162 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,162 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,189 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,747 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:05:59,771 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,780 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,783 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,786 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,789 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,794 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,795 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:05:59,821 - INFO - 127.0.0.1 - - [07/Jan/2026 14:05:59] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:19:47,804 - INFO - Use pytorch device_name: cpu
+2026-01-07 14:19:47,804 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 14:19:48,941 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:19:48,968 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,972 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,982 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,986 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,990 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,994 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:48,996 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:48] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:49,031 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:49] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:19:54,476 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 14:19:54,695 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 14:19:54,695 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 14:19:54,695 - INFO - Scheduler started
+2026-01-07 14:19:54,709 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-07 14:19:54,709 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-07 14:19:54,711 - INFO -  * Restarting with stat
+2026-01-07 14:19:56,169 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:19:56,194 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,199 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,208 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,211 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,213 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,219 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,222 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:56,255 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:56] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,518 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "GET / HTTP/1.1" 200 -
+2026-01-07 14:19:57,541 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,558 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,562 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,573 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,576 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,579 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,589 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:19:57,592 - INFO - 127.0.0.1 - - [07/Jan/2026 14:19:57] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:05,075 - INFO - Use pytorch device_name: cpu
+2026-01-07 14:20:05,075 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-01-07 14:20:10,227 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:20:10,251 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,256 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,267 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,269 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,271 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,277 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,280 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:10,298 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:10] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:12,654 - INFO - Save model to E:\project\models\ranking_model
+2026-01-07 14:20:12,932 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-07 14:20:12,932 - INFO - Added job "fetch_remote_jobs" to job store "default"
+2026-01-07 14:20:12,932 - INFO - Scheduler started
+2026-01-07 14:20:12,952 - WARNING -  * Debugger is active!
+2026-01-07 14:20:12,958 - INFO -  * Debugger PIN: 960-560-375
+2026-01-07 14:20:13,523 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 14:20:13,547 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,551 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,554 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,563 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,565 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,569 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,573 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:13,599 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:13] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,109 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:20:14,134 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,139 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,144 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,151 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,154 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,160 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,161 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,188 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,700 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "GET / HTTP/1.1" 200 -
+2026-01-07 14:20:14,722 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,735 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,737 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,746 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,753 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,755 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,760 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:14,765 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:14] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,230 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "GET /news HTTP/1.1" 200 -
+2026-01-07 14:20:16,254 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,270 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,273 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,276 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,286 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,291 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,297 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,301 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,891 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "GET /upload HTTP/1.1" 200 -
+2026-01-07 14:20:16,915 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,923 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,926 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,930 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,934 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,938 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,940 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:16,964 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:16] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,213 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "GET /jobs HTTP/1.1" 200 -
+2026-01-07 14:20:19,250 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,257 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,265 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,807 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "GET /score HTTP/1.1" 200 -
+2026-01-07 14:20:19,832 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,839 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,843 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,847 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,849 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,855 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,858 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:19,915 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:19] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,178 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "GET /candidate HTTP/1.1" 200 -
+2026-01-07 14:20:20,201 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,204 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/js/jquery.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,210 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,214 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,218 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,224 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,225 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:20,249 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:20] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,025 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "GET / HTTP/1.1" 200 -
+2026-01-07 14:20:21,050 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,061 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,066 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,077 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,079 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,083 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,090 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:21,095 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:21] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,584 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "GET /news HTTP/1.1" 200 -
+2026-01-07 14:20:31,617 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/css/main.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,626 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/css/fontawesome-all.min.css HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,631 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/js/browser.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,637 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/js/breakpoints.min.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,646 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/js/util.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,649 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/js/main.js HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,653 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/webfonts/fa-brands-400.woff2 HTTP/1.1[0m" 304 -
+2026-01-07 14:20:31,662 - INFO - 127.0.0.1 - - [07/Jan/2026 14:20:31] "[36mGET /assets/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
