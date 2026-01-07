@@ -12,3 +12,8 @@ spacy
 torch
 tqdm
 scikit-learn
+pdfplumber
+apscheduler
+opencv-python
+
+

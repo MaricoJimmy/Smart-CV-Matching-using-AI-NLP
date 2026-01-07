@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Candidate – Smart CV Analyzer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+
+    <style>
+      .tag {
+        display: inline-block;
+        background: #2d6cdf;
+        color: #fff;
+        padding: 0.35em 0.75em;
+        margin: 0.25em;
+        border-radius: 6px;
+        font-size: 0.85em;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper">
+      <!-- Main -->
+      <div id="main">
+        <div class="inner">
+          <!-- Header -->
+          <header id="header">
+            <a href="/" class="logo">
+              <strong>Smart CV Analyzer</strong>
+            </a>
+          </header>
+
+          <!-- Candidate Info -->
+          <section>
+            <header class="major">
+              <h2>Candidate Information</h2>
+            </header>
+
+            <p>
+              Candidate details extracted automatically from the uploaded CV
+              using <strong>Named Entity Recognition (NER)</strong>.
+            </p>
+
+            <!-- Personal Info -->
+            <div class="box">
+              <h3>Personal Information</h3>
+              <p><strong>Name:</strong> <span id="name">-</span></p>
+              <p><strong>Email:</strong> <span id="email">-</span></p>
+              <p><strong>Phone:</strong> <span id="phone">-</span></p>
+            </div>
+
+            <!-- Skills -->
+            <div class="box">
+              <h3>Extracted Skills</h3>
+              <div id="skills"><i>No skills detected.</i></div>
+            </div>
+
+            <!-- Action -->
+            <ul class="actions">
+              <li>
+                <a href="/score" class="button primary">
+                  Analyze & Scoring →
+                </a>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+       <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <!-- Menu -->
+          <nav id="menu">
+            <header class="major">
+              <h2>Menu</h2>
+            </header>
+            <ul>
+              <li><a href="/">Homepage</a></li>
+              <li><a href="/upload">Upload CV</a></li>
+              <li><a href="/candidate">Candidate</a></li>
+              <li><a href="/score">Analyze CV</a></li>
+              <li><a href="/jobs">Job Matching</a></li>
+            </ul>
+          </nav>
+
+    <!-- Script -->
+    <script>
+      // Normalize skills from ANY NER format
+   
+      function normalizeSkills(skills) {
+        if (!skills) return [];
+
+        // Case 1: Array (most common)
+        if (Array.isArray(skills)) {
+          return skills
+            .map((s) => {
+              if (typeof s === "string") return s;
+
+              if (typeof s === "object") {
+                return s.text || s.skill || s.name || s.value || "";
+              }
+
+              return "";
+            })
+            .filter((s) => s && s.trim() !== "");
+        }
+
+        // Case 2: String
+        if (typeof skills === "string") {
+          return skills
+            .split(/,|;/)
+            .map((s) => s.trim())
+            .filter(Boolean);
+        }
+
+        // Case 3: Object { skill: true }
+        if (typeof skills === "object") {
+          return Object.keys(skills);
+        }
+
+        return [];
+      }
+
+      // =============================
+      // Load CV result
+      // =============================
+      const raw = localStorage.getItem("cv_result");
+
+      if (!raw) {
+        alert("No CV data found. Please upload a CV first.");
+        window.location.href = "/upload";
+      }
+
+      const data = JSON.parse(raw || "{}");
+
+      // 🔥 BACKEND TRẢ VỀ KEY = candidate
+      const ner = data.candidate || {};
+
+      // =============================
+      // Personal Info
+      // =============================
+      document.getElementById("name").innerText = ner.name || "Unknown";
+      document.getElementById("email").innerText = ner.email || "Unknown";
+      document.getElementById("phone").innerText = ner.phone || "Unknown";
+
+      // =============================
+      // Skills
+      // =============================
+      const skills = normalizeSkills(ner.skills);
+      const skillsDiv = document.getElementById("skills");
+
+      if (skills.length > 0) {
+        skillsDiv.innerHTML = skills
+          .map((s) => `<span class="tag">${s}</span>`)
+          .join("");
+      } else {
+        skillsDiv.innerHTML = "<i>No skills detected.</i>";
+      }
+
+      // Debug (có thể xóa sau)
+      console.log("NER RAW:", ner);
+      console.log("SKILLS:", skills);
+    </script>
+
+            <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

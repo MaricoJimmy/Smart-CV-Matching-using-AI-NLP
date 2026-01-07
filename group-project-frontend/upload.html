@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Upload CV – Smart CV Analyzer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+      /* Box & form  */
+      .box {
+        background: #f7f7f7;
+        border-radius: 8px;
+        padding: 1em 1.5em;
+        margin-top: 1em;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      form .fields {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+      }
+
+      form input[type="file"] {
+        padding: 0.5em;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+
+      #status {
+        font-weight: 500;
+        color: #333;
+      }
+
+      #nextActions {
+        display: flex;
+        gap: 1em;
+        flex-wrap: wrap;
+      }
+
+      #nextActions a.button {
+        min-width: 160px;
+        text-align: center;
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 600px) {
+        #nextActions {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper">
+      <!-- Main -->
+      <div id="main">
+        <div class="inner">
+          <!-- Header -->
+          <header id="header">
+            <a href="/" class="logo">
+              <strong>Smart CV Analyzer</strong>
+            </a>
+          </header>
+
+          <!-- Upload Section -->
+          <section>
+            <header class="major">
+              <h2>Upload CV</h2>
+            </header>
+
+            <p>
+              Upload your CV (PDF, DOCX, or image). The system will
+              automatically extract candidate information using
+              <strong>NER</strong> and recommend suitable jobs.
+            </p>
+
+            <!-- Upload Form -->
+            <form id="uploadForm" enctype="multipart/form-data" class="box">
+              <div class="fields">
+                <div class="field">
+                  <label for="cv_file"><strong>Select CV file:</strong></label>
+                  <input
+                    type="file"
+                    id="cv_file"
+                    name="cv_file"
+                    accept=".pdf,.docx,.png,.jpg,.jpeg"
+                    required
+                  />
+                </div>
+              </div>
+
+              <ul class="actions" style="margin-top: 1em">
+                <li>
+                  <button type="submit" class="button primary">
+                    Upload & Analyze
+                  </button>
+                </li>
+              </ul>
+            </form>
+
+            <!-- Status -->
+            <div id="status" class="box" style="display: none"></div>
+
+            <!-- Next Actions -->
+            <ul id="nextActions" class="actions" style="display: none">
+              <li>
+                <a href="/candidate" class="button"> View Candidate Info → </a>
+              </li>
+              <li>
+                <a href="/score" class="button primary">
+                  Analyze & Scoring →
+                </a>
+              </li>
+              <li>
+                <a href="/jobs" class="button"> Job Matching → </a>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+       <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <!-- Menu -->
+          <nav id="menu">
+            <header class="major">
+              <h2>Menu</h2>
+            </header>
+            <ul>
+              <li><a href="/">Homepage</a></li>
+              <li><a href="/upload">Upload CV</a></li>
+              <li><a href="/candidate">Candidate</a></li>
+              <li><a href="/score">Analyze CV</a></li>
+              <li><a href="/jobs">Job Matching</a></li>
+            </ul>
+          </nav>
+
+    <!-- Script -->
+    <script>
+      const form = document.getElementById("uploadForm");
+      const statusBox = document.getElementById("status");
+      const nextActions = document.getElementById("nextActions");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        statusBox.style.display = "block";
+        statusBox.textContent = " Uploading & analyzing CV...";
+        nextActions.style.display = "none";
+
+        const formData = new FormData(form);
+
+        try {
+          const res = await fetch("/api/upload", {
+            method: "POST",
+            body: formData,
+          });
+
+          if (!res.ok) {
+            throw new Error("Server error");
+          }
+
+          const data = await res.json();
+
+          if (data.error) {
+            statusBox.textContent = " Error: " + data.error;
+            return;
+          }
+
+          // Save result for other pages
+          localStorage.setItem("cv_result", JSON.stringify(data));
+
+          statusBox.textContent =
+            " CV analyzed successfully! You can now view candidate info, scores, and job matches.";
+
+          nextActions.style.display = "flex";
+        } catch (err) {
+          statusBox.textContent = " Failed to analyze CV. Please try again.";
+        }
+      });
+    </script>
+
+
+        <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

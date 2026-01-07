@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Jobs – Smart CV Analyzer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+
+    <style>
+      .skill-tag {
+        display: inline-block;
+        background: #eee;
+        color: #333;
+        padding: 3px 8px;
+        margin: 2px;
+        border-radius: 6px;
+        font-size: 13px;
+      }
+      .skill-match {
+        background: #22c55e;
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper">
+      <!-- Main -->
+      <div id="main">
+        <div class="inner">
+          <!-- Header -->
+          <header id="header">
+            <a href="/" class="logo">
+              <strong>Smart CV Analyzer</strong>
+            </a>
+          </header>
+
+          <!-- Jobs Section -->
+          <section>
+            <header class="major">
+              <h2>Recommended Jobs</h2>
+            </header>
+
+            <p>
+              Below are job positions that best match the candidate profile
+              based on semantic similarity analysis.
+            </p>
+
+            <div class="posts" id="jobList">
+              <p>Upload a CV to see job recommendations.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <nav id="menu">
+            <header class="major">
+              <h2>Menu</h2>
+            </header>
+            <ul>
+              <li><a href="/">Homepage</a></li>
+              <li><a href="/upload">Upload CV</a></li>
+              <li><a href="/candidate">Candidate</a></li>
+              <li><a href="/score">Analyze CV</a></li>
+              <li><a href="/jobs">Job Matching</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Job Details Modal -->
+    <div
+      class="modal fade"
+      id="jobModal"
+      tabindex="-1"
+      aria-labelledby="jobModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="jobModalLabel">Job Details</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body" id="jobModalBody">Loading...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+
+    <script>
+      const container = document.getElementById("jobList");
+      const stored = localStorage.getItem("cv_result");
+      const jobModal = document.getElementById("jobModal");
+      const jobModalBody = document.getElementById("jobModalBody");
+
+      function normalizeSkills(skills) {
+        return skills.map((s) => s.trim());
+      }
+
+      async function showJob(idx) {
+        const modal = new bootstrap.Modal(jobModal);
+        jobModalBody.innerHTML = "Loading...";
+        modal.show();
+
+        try {
+          const res = await fetch(`/job_detail/${idx}`);
+          const j = await res.json();
+
+          const jobSkills = normalizeSkills(j.skills || []);
+          const skillHtml = jobSkills
+            .map((s) =>
+              window.__cvSkills?.includes(s.toLowerCase())
+                ? `<span class="skill-tag skill-match">${s}</span>`
+                : `<span class="skill-tag">${s}</span>`
+            )
+            .join("");
+
+          jobModalBody.innerHTML = `
+            <h4>${j.job_title}</h4>
+            <p><b>Company:</b> ${j.company}</p>
+            <p><b>Location:</b> ${j.location}</p>
+            <p><b>Salary:</b> ${j.salary}</p>
+
+            <hr />
+            <p><b>Required Skills:</b></p>
+            <div>${skillHtml}</div>
+
+            <hr />
+            <p style="white-space: pre-line">${
+              j.description || "No description"
+            }</p>
+          `;
+        } catch (err) {
+          jobModalBody.innerHTML = "<p>Error loading job details.</p>";
+        }
+      }
+
+      if (!stored) {
+        container.innerHTML =
+          "<p>No CV data found. Please upload a CV first.</p>";
+      } else {
+        const data = JSON.parse(stored);
+        const jobs = data.recommendations ?? [];
+
+        if (!jobs.length) {
+          container.innerHTML =
+            "<p>No suitable jobs were found for this CV.</p>";
+        } else {
+          container.innerHTML = "";
+
+          jobs.forEach((job, i) => {
+            const title = job.Job ?? "Unknown Job";
+            const company = job.Company ?? "Unknown";
+            const score = Number(job.Score ?? 0);
+
+            let badge = "";
+            if (i === 0) badge = "🥇 Best Match";
+            else if (i === 1) badge = "🥈 Strong Match";
+            else if (i === 2) badge = "🥉 Potential Match";
+
+            let color = "#ef4444";
+            if (score >= 80) color = "#22c55e";
+            else if (score >= 60) color = "#facc15";
+
+            container.innerHTML += `
+              <article>
+                <header>
+                  <h3>${title}</h3>
+                </header>
+
+                <p><strong>Company:</strong> ${company}</p>
+                <p>
+                  <strong>Matching Score:</strong>
+                  <span style="font-weight:700;color:${color}">${score.toFixed(
+              2
+            )}%</span>
+                </p>
+
+                <p>${badge}</p>
+
+                <ul class="actions">
+                  <li>
+                    <a href="javascript:void(0)" class="button primary" onclick="showJob(${
+                      job.idx
+                    })">
+                      View Details
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/score" class="button">View Score</a>
+                  </li>
+                </ul>
+              </article>
+            `;
+          });
+        }
+      }
+    </script>
+  </body>
+</html>

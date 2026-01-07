@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Score – Smart CV Analyzer</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper">
+      <!-- Main Content -->
+      <div id="main">
+        <div class="inner">
+          <!-- Header -->
+          <header id="header">
+            <a href="/" class="logo">
+              <strong>Smart CV Analyzer</strong>
+            </a>
+          </header>
+
+          <!-- Score Section -->
+          <section>
+            <header class="major">
+              <h2>CV Analysis & Scoring</h2>
+            </header>
+
+            <p>
+              The table below shows the ranking of job positions based on
+              similarity between the uploaded CV and job descriptions.
+            </p>
+
+            <!-- Table -->
+            <table class="alt">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Company</th>
+                  <th>Job Title</th>
+                  <th>Score (%)</th>
+                </tr>
+              </thead>
+              <tbody id="scoreTable">
+                <tr>
+                  <td colspan="4">Upload a CV to see results</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <!-- Chart -->
+            <canvas
+              id="scoreChart"
+              height="100"
+              style="margin-top: 30px"
+            ></canvas>
+          </section>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <nav id="menu">
+            <header class="major">
+              <h2>Menu</h2>
+            </header>
+            <ul>
+              <li><a href="/">Homepage</a></li>
+              <li><a href="/upload">Upload CV</a></li>
+              <li><a href="/candidate">Candidate</a></li>
+              <li><a href="/score">Analyze CV</a></li>
+              <li><a href="/jobs">Job Matching</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Script for rendering CV scores and chart -->
+    <script>
+      const table = document.getElementById("scoreTable");
+      const chartCanvas = document
+        .getElementById("scoreChart")
+        .getContext("2d");
+      const stored = localStorage.getItem("cv_result");
+
+      if (!stored) {
+        table.innerHTML =
+          "<tr><td colspan='4'>No CV data found. Please upload a CV.</td></tr>";
+      } else {
+        const data = JSON.parse(stored);
+        const jobs = data.recommendations ?? [];
+
+        if (!jobs.length) {
+          table.innerHTML =
+            "<tr><td colspan='4'>No matching jobs found.</td></tr>";
+        } else {
+          table.innerHTML = "";
+
+          const labels = [];
+          const scores = [];
+
+          jobs.forEach((job, i) => {
+            const company = job.Company ?? "Unknown";
+            const title = job.Job ?? "Unknown";
+            const rawScore = job.Score ?? 0;
+            const score = Number(rawScore);
+
+            labels.push(`${title} @ ${company}`);
+            scores.push(score);
+
+            // Set color for table
+            let colorStyle = "";
+            if (score >= 80) {
+              colorStyle = "style='color:#22c55e;font-weight:700'";
+            } else if (score >= 60) {
+              colorStyle = "style='color:#facc15;font-weight:700'";
+            } else {
+              colorStyle = "style='color:#ef4444;font-weight:700'";
+            }
+
+            table.innerHTML += `
+              <tr>
+                <td>${i + 1}</td>
+                <td>${company}</td>
+                <td>${title}</td>
+                <td ${colorStyle}>${score.toFixed(2)}%</td>
+              </tr>
+            `;
+          });
+
+          // Chart.js bar chart
+          new Chart(chartCanvas, {
+            type: "bar",
+            data: {
+              labels: labels,
+              datasets: [
+                {
+                  label: "Match Score (%)",
+                  data: scores,
+                  backgroundColor: scores.map((s) =>
+                    s >= 80 ? "#22c55e" : s >= 60 ? "#facc15" : "#ef4444"
+                  ),
+                  borderRadius: 6,
+                },
+              ],
+            },
+            options: {
+              responsive: true,
+              plugins: {
+                legend: { display: false },
+                tooltip: { enabled: true },
+              },
+              scales: {
+                y: {
+                  beginAtZero: true,
+                  max: 100,
+                  title: {
+                    display: true,
+                    text: "Score (%)",
+                  },
+                },
+                x: {
+                  ticks: { autoSkip: false },
+                },
+              },
+            },
+          });
+        }
+      }
+    </script>
+
+    <!-- Additional Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

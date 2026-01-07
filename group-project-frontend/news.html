@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>News – Smart CV Analyzer</title>
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+        overflow: hidden;
+        width: 300px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+      }
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+      .card-content {
+        padding: 15px;
+      }
+      .card-content h3 {
+        margin-top: 0;
+      }
+      .actions {
+        margin-top: 10px;
+      }
+      .details-content {
+        display: none;
+        margin-top: 10px;
+        padding: 10px;
+        background-color: #e9ecef;
+        border-radius: 5px;
+      }
+      .section-header h2 {
+        margin-bottom: 15px;
+        border-bottom: 2px solid #3d4449;
+        padding-bottom: 6px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+
+  <body class="is-preload">
+    <div id="wrapper">
+      <!-- Main Content -->
+      <div id="main">
+        <div class="inner">
+          <header id="header">
+            <a href="index.html" class="logo">
+              <strong>Smart CV Analyzer – News</strong>
+            </a>
+            <ul class="icons">
+              <li>
+                <a href="https://github.com/" class="icon brands fa-github"
+                  ><span class="label">GitHub</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/"
+                  class="icon brands fa-linkedin"
+                  ><span class="label">LinkedIn</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.google.com/?hl=vi"
+                  class="icon brands fa-google"
+                  ><span class="label">Google</span></a
+                >
+              </li>
+            </ul>
+          </header>
+
+          <!-- Recommended Jobs -->
+          <section>
+            <div class="section-header">
+              <h2>Recommended Jobs</h2>
+            </div>
+            <div class="cards">
+              <!-- Java Developer -->
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRRZt9HtUTldMpDPN79016PswZFSBQXgrkFQ&s"
+                  alt="Java Developer"
+                />
+                <div class="card-content">
+                  <h3>Java Developer at FPT</h3>
+                  <p>
+                    Deadline: 20/01/2026. Matches your Java & Spring Boot
+                    skills.
+                  </p>
+                  <ul class="actions">
+                    <li><a href="#" class="button details-btn">Details</a></li>
+                  </ul>
+                  <div class="details-content">
+                    <p>
+                      The Java Developer position at FPT requires Spring Boot
+                      experience, international work opportunities, and AI &
+                      Cloud training.
+                    </p>
+                    <ul>
+                      <li>Java & Spring Boot skills</li>
+                      <li>Career advancement opportunities</li>
+                      <li>AI & Cloud training support</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Data Analyst -->
+              <div class="card">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/VNG_Corp._logo.svg/1200px-VNG_Corp._logo.svg.png"
+                  alt="Data Analyst"
+                />
+                <div class="card-content">
+                  <h3>Data Analyst at VNG</h3>
+                  <p>
+                    Deadline: 25/01/2026. Matches your data analysis and Excel
+                    skills.
+                  </p>
+                  <ul class="actions">
+                    <li><a href="#" class="button details-btn">Details</a></li>
+                  </ul>
+                  <div class="details-content">
+                    <p>
+                      Data Analyst at VNG requires data analysis, statistics,
+                      and working with Excel, SQL & BI tools.
+                    </p>
+                    <ul>
+                      <li>Excel, SQL, BI tools skills</li>
+                      <li>Participation in gaming & AI projects</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Frontend Developer -->
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Q1LyOxc49z4Xhwisfd8IUYkJkcy2V_G5vA&s"
+                  alt="Frontend Developer"
+                />
+                <div class="card-content">
+                  <h3>Frontend Developer at TMA</h3>
+                  <p>
+                    Deadline: 30/01/2026. Requires HTML, CSS, JavaScript, and
+                    React.
+                  </p>
+                  <ul class="actions">
+                    <li><a href="#" class="button details-btn">Details</a></li>
+                  </ul>
+                  <div class="details-content">
+                    <p>
+                      TMA Solutions is hiring Frontend Developers for
+                      international web projects using advanced React &
+                      JavaScript.
+                    </p>
+                    <ul>
+                      <li>HTML, CSS, JavaScript, React</li>
+                      <li>International work opportunities</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Top Trending Industries -->
+          <section>
+            <div class="section-header">
+              <h2>Top Trending Industries</h2>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW2uPn4QNr814KctDEBRL9RQ3T-wcniBiaUQ&s"
+                  alt="Information Technology"
+                />
+                <div class="card-content">
+                  <h3>Information Technology</h3>
+                  <p>
+                    Hiring demand is growing strongly in 2026, especially web
+                    development and AI.
+                  </p>
+                </div>
+              </div>
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz_rLGqrIduC7c3WhZQCx6a6BuU6H6ewrcPA&s"
+                  alt="Data Science"
+                />
+                <div class="card-content">
+                  <h3>Data Science & Analytics</h3>
+                  <p>
+                    Data analysts are highly sought after by major companies.
+                  </p>
+                </div>
+              </div>
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4BY1ucDeu8o7hbANlAHRoPaJyokvPYPF6Og&s"
+                  alt="Marketing & Sales"
+                />
+                <div class="card-content">
+                  <h3>Marketing & Sales</h3>
+                  <p>
+                    Digital Marketing and Sales Executive roles are highly
+                    prioritized by companies.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Top Employers -->
+          <section>
+            <div class="section-header">
+              <h2>Top Employers</h2>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRRZt9HtUTldMpDPN79016PswZFSBQXgrkFQ&s"
+                  alt="FPT Software"
+                />
+                <div class="card-content">
+                  <h3>FPT Software</h3>
+                  <p>Hiring multiple IT and Software Developer positions.</p>
+                </div>
+              </div>
+              <div class="card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSaQfq6A2KnC_RvSvR5g0Lrv1m90-E88Cdzw&s"
+                  alt="VNG Corporation"
+                />
+                <div class="card-content">
+                  <h3>VNG Corporation</h3>
+                  <p>
+                    Specializing in Data & Gaming, offering opportunities for
+                    developers and data analysts.
+                  </p>
+                </div>
+              </div>
+              <div class="card">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/f/f9/TMA-Solutions-Logo.png"
+                  alt="TMA Solutions"
+                />
+                <div class="card-content">
+                  <h3>TMA Solutions</h3>
+                  <p>
+                    Providing many international work opportunities for software
+                    engineers.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <!-- Search -->
+          <section id="search" class="alt">
+            <form method="post" action="#">
+              <input type="text" name="query" placeholder="Search features" />
+            </form>
+          </section>
+          <!-- Menu -->
+          <nav id="menu">
+            <header class="major">
+              <h2>Menu</h2>
+            </header>
+            <ul>
+              <li><a href="/">Homepage</a></li>
+              <li><a href="/news">News</a></li>
+              <li><a href="/upload">Upload CV</a></li>
+            </ul>
+          </nav>
+
+          <!-- Contact -->
+          <section>
+            <header class="major">
+              <h2>Contact</h2>
+            </header>
+            <ul class="contact">
+              <li class="icon solid fa-envelope">
+                <a href="#">smartcvanalyzer@gmail.com</a>
+              </li>
+              <li class="icon solid fa-phone">(+84) 000 000 000</li>
+              <li class="icon solid fa-home">Hanoi, Vietnam</li>
+            </ul>
+          </section>
+
+          <!-- Footer -->
+          <footer id="footer">
+            <p class="copyright">
+              &copy; Smart CV Analyzer. All rights reserved.
+            </p>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+      $(function () {
+        $(".details-btn").click(function (e) {
+          e.preventDefault();
+          $(this).closest(".card").find(".details-content").slideToggle();
+        });
+      });
+    </script>
+  </body>
+</html>
